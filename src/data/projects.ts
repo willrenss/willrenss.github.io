@@ -10,7 +10,8 @@ export type Logo =
   | { kind: 'mark'; src: string; bg: string } // small mark centered on a coloured tile
   | { kind: 'letter'; letter: string };
 
-export type Slide = { label: L10n; src?: string };
+// device/path override the project's defaults, so one project can mix web and phone screens.
+export type Slide = { label: L10n; src?: string; device?: 'browser' | 'phone'; path?: string };
 
 export type Project = {
   slug: string;
@@ -133,12 +134,33 @@ export const projects: Project[] = [
     platform: { en: 'FULLSTACK', id: 'FULLSTACK' },
     categories: ['fullstack'],
     logo: { kind: 'mark', src: asset('projects/logo-cherry.png'), bg: '#ffffff' },
-    tagline: { en: 'Fullstack project: Vue.js, Laravel and Flutter.', id: 'Proyek fullstack: Vue.js, Laravel, dan Flutter.' },
-    description: { en: 'Fullstack project built with Vue.js, Laravel and Flutter.', id: 'Proyek fullstack yang dibangun dengan Vue.js, Laravel, dan Flutter.' },
-    stack: ['Vue.js', 'Laravel', 'Flutter'],
-    highlights: [],
-    device: 'none',
-    slides: [],
+    tagline: { en: 'Event ticketing: a web app for organisers, a mobile app for buyers.', id: 'Tiket acara: web untuk penyelenggara, aplikasi mobile untuk pembeli.' },
+    description: {
+      en: 'An event ticketing platform. Organisers create events on the web, with registration forms, participant data, transactions, certificates and Q&A; buyers browse news, genres and events in the mobile app, pick tickets and pay, backed by a Laravel API.',
+      id: 'Platform tiket acara. Penyelenggara membuat acara di web, lengkap dengan form pendaftaran, data peserta, transaksi, sertifikat, dan tanya jawab; pembeli menjelajahi berita, genre, dan acara di aplikasi mobile, memilih tiket, lalu membayar, didukung API Laravel.',
+    },
+    stack: ['Vue.js', 'Vuetify', 'Tailwind', 'Laravel', 'Flutter'],
+    highlights: [
+      { en: 'Organiser dashboard: event profile, registration form builder, participants, transactions and certificates', id: 'Dasbor penyelenggara: profil acara, pembuat form pendaftaran, peserta, transaksi, dan sertifikat' },
+      { en: 'Mobile app to discover events by genre, choose tickets and track payment status', id: 'Aplikasi mobile untuk mencari acara per genre, memilih tiket, dan memantau status pembayaran' },
+      { en: 'Admin tools for event categories, genres, cities, news and withdrawals', id: 'Fitur admin untuk kategori acara, genre, kota, berita, dan penarikan dana' },
+    ],
+    device: 'browser',
+    windowPath: 'cherry-ticket / home',
+    slides: [
+      { label: { en: 'Web · Home', id: 'Web · Beranda' }, src: asset('projects/cherry-web-1.jpg'), path: 'cherry-ticket / home' },
+      { label: { en: 'Web · Product', id: 'Web · Produk' }, src: asset('projects/cherry-web-2.jpg'), path: 'cherry-ticket / product' },
+      { label: { en: 'Web · Login', id: 'Web · Masuk' }, src: asset('projects/cherry-web-3.jpg'), path: 'cherry-ticket / login' },
+      { label: { en: 'Web · Sign Up', id: 'Web · Daftar' }, src: asset('projects/cherry-web-4.jpg'), path: 'cherry-ticket / register' },
+      { label: { en: 'Mobile · Get Started', id: 'Mobile · Mulai' }, src: asset('projects/cherry-mobile-1.jpg'), device: 'phone', path: 'cherry-ticket-mobile / get-started' },
+      { label: { en: 'Mobile · Home', id: 'Mobile · Beranda' }, src: asset('projects/cherry-mobile-2.jpg'), device: 'phone', path: 'cherry-ticket-mobile / home' },
+      { label: { en: 'Mobile · Ticket', id: 'Mobile · Tiket' }, src: asset('projects/cherry-mobile-3.jpg'), device: 'phone', path: 'cherry-ticket-mobile / ticket' },
+      { label: { en: 'Mobile · Transaction', id: 'Mobile · Transaksi' }, src: asset('projects/cherry-mobile-4.jpg'), device: 'phone', path: 'cherry-ticket-mobile / transaction' },
+    ],
+    footnote: {
+      en: 'Web screens from the live site. Mobile screens recreated from the Flutter UI with dummy data.',
+      id: 'Tampilan web dari situs live. Tampilan mobile dibuat ulang dari UI Flutter dengan data dummy.',
+    },
     featured: false,
   },
   {
@@ -251,13 +273,13 @@ export const projects: Project[] = [
     ],
     device: 'phone',
     windowPath: 'lectio / saved-books',
-    // Screens use third-party sample photos and stay unpublished until replaced with neutral content.
     slides: [
-      { label: { en: 'Saved Books', id: 'Buku Tersimpan' } },
-      { label: { en: 'Character Map', id: 'Peta Karakter' } },
-      { label: { en: 'Character Details', id: 'Detail Karakter' } },
-      { label: { en: 'Traits & Notes', id: 'Sifat & Catatan' } },
+      { label: { en: 'Saved Books', id: 'Buku Tersimpan' }, src: asset('projects/lectio-1.png') },
+      { label: { en: 'Character Map', id: 'Peta Karakter' }, src: asset('projects/lectio-2.png') },
+      { label: { en: 'Character Details', id: 'Detail Karakter' }, src: asset('projects/lectio-3.png') },
+      { label: { en: 'Traits & Notes', id: 'Sifat & Catatan' }, src: asset('projects/lectio-4.png') },
     ],
+    footnote: { en: 'Captured from the iOS simulator with sample data.', id: 'Diambil dari simulator iOS dengan data contoh.' },
     featured: true,
   },
   {
@@ -280,13 +302,13 @@ export const projects: Project[] = [
     ],
     device: 'phone',
     windowPath: 'nowi / map',
-    // Screens use third-party event posters and stay unpublished until replaced with neutral content.
     slides: [
-      { label: { en: 'Map', id: 'Peta' } },
-      { label: { en: 'Search', id: 'Cari' } },
-      { label: { en: 'Event Detail', id: 'Detail Acara' } },
-      { label: { en: 'Check-in', id: 'Check-in' } },
+      { label: { en: 'Map', id: 'Peta' }, src: asset('projects/nowi-1.png') },
+      { label: { en: 'Search', id: 'Cari' }, src: asset('projects/nowi-2.png') },
+      { label: { en: 'Event Detail', id: 'Detail Acara' }, src: asset('projects/nowi-3.png') },
+      { label: { en: 'Check-in', id: 'Check-in' }, src: asset('projects/nowi-4.png') },
     ],
+    footnote: { en: 'Screens from the app design. Posters and avatars are sample content.', id: 'Tampilan dari desain aplikasi. Poster dan avatar adalah konten contoh.' },
     featured: true,
   },
   {

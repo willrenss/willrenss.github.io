@@ -1,13 +1,18 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { useI18n } from '../i18n';
-import { asset, projectBySlug, projects, type Project } from '../data/projects';
+import { asset, projectBySlug, projects, type Project, type Slide } from '../data/projects';
 import { ProjectLogo } from '../components/ui';
 import { NotFound } from './NotFound';
 
+const slideDevice = (p: Project, s: Slide) => s.device ?? p.device;
+
 function PhoneHero({ project, index }: { project: Project; index: number }) {
-  const n = project.slides.length;
-  const at = (k: number) => project.slides[(index + k + n) % n];
+  // Only the phone screens rotate through the three-phone hero.
+  const phones = project.slides.filter((s) => slideDevice(project, s) === 'phone');
+  const n = phones.length;
+  const pos = Math.max(0, phones.indexOf(project.slides[index]));
+  const at = (k: number) => phones[(pos + k + n) % n];
   // Matches the Figma frames: active screen in the middle, the next two as smaller neighbours.
   const mid = at(0);
   const left = at(1);
@@ -102,9 +107,9 @@ export function ProjectPage() {
                   <img src={asset('icons/win-red.svg')} width={10} height={10} alt="" />
                   <img src={asset('icons/win-yellow.svg')} width={10} height={10} alt="" />
                   <img src={asset('icons/win-green.svg')} width={10} height={10} alt="" />
-                  <span>{project.windowPath}</span>
+                  <span>{slide.path ?? project.windowPath}</span>
                 </div>
-                {project.device === 'browser' ? (
+                {slideDevice(project, slide) === 'browser' ? (
                   <img className="window__slide" src={slide.src} alt={`${project.name} – ${tr(slide.label)}`} />
                 ) : (
                   <div className="window__stage" role="img" aria-label={`${project.name} – ${tr(slide.label)}`}>
@@ -117,7 +122,7 @@ export function ProjectPage() {
               <div className="slide-strip" role="tablist" aria-label={t('viewer.slides')}>
                 {project.slides.map((s, i) => (
                   <button key={s.label.en} role="tab" aria-selected={i === index} className={`slide-thumb ${i === index ? 'is-active' : ''}`} onClick={() => setIndex(i)}>
-                    <span className={`slide-thumb__img ${project.device === 'phone' ? 'slide-thumb__img--phone' : ''}`}>
+                    <span className={`slide-thumb__img ${slideDevice(project, s) === 'phone' ? 'slide-thumb__img--phone' : ''}`}>
                       {s.src ? (
                         <img src={s.src} alt="" loading="lazy" />
                       ) : (

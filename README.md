@@ -37,6 +37,5 @@ The build also copies `index.html` to `404.html` so deep links such as `/project
 
 ## Notes
 
-- Lectio and Nowi screens are not published yet: their sample screens contain third-party photos and posters. Add neutral screenshots to their `slides` (`src` field) to show them.
 - Office projects (Digital Insight, Cost Base Unit, CKB Logistics) show recreated screens with dummy data.
 - Translations use a small built-in context instead of react-i18next, and the wheel uses a hand-written spring instead of Framer Motion, to keep the bundle small.
