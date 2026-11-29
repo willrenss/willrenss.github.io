@@ -78,7 +78,15 @@ export function Nav() {
     <header className={`nav ${scrolled ? 'nav--scrolled' : ''}`}>
       <nav className="nav__bar" aria-label="Main">
         <Link to="/" className="nav__logo" aria-label="William, home">
-          <span className="nav__mark" aria-hidden="true" />
+          {/* WL serif monogram (Figma: Logo / WL Monogram); follows the heading colour in both themes */}
+          <svg className="nav__mark" viewBox="190 210 820 820" aria-hidden="true">
+            <g fill="currentColor">
+              <path d="M245 408 L430 408 C404 418 394 446 408 470 L493 650 L556 518 L578 552 C530 650 490 730 462 800 L315 470 C298 438 275 420 245 408 Z" />
+              <path d="M470 408 L610 408 L690 565 L635 670 L578 552 C565 520 545 470 520 440 C505 420 490 412 470 408 Z" />
+              <path d="M708 408 L910 408 C875 418 845 438 810 470 C760 518 700 580 640 662 L690 565 C730 520 755 480 752 452 C750 430 735 415 708 408 Z" />
+              <path d="M487 830 C560 812 610 770 655 690 C700 610 760 545 815 495 C785 540 760 590 745 640 L716 790 L810 790 C880 790 925 750 958 690 L918 830 Z" />
+            </g>
+          </svg>
           <span>William.</span>
         </Link>
         <ul className={`nav__links ${open ? 'is-open' : ''}`}>

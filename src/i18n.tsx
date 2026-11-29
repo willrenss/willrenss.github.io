@@ -34,11 +34,11 @@ const strings = {
   'about.tag': { en: 'About', id: 'Tentang' },
   'about.title': { en: 'Good code starts with understanding people.', id: 'Kode yang baik berawal dari memahami orang.' },
   'about.bio': {
-    en: 'I’m a Software Developer focused on React, building responsive and scalable interfaces that follow modern UX standards. A graduate of Atma Jaya Yogyakarta University (Cum Laude), I’m adaptable, I enjoy mentoring younger learners, and I’m joining Apple Developer Academy to grow in Swift and iOS.',
-    id: 'Saya Software Developer yang berfokus pada React, membangun antarmuka responsif dan skalabel sesuai standar UX modern. Lulusan Universitas Atma Jaya Yogyakarta (Cum Laude), saya mudah beradaptasi, senang membimbing pelajar muda, dan akan bergabung di Apple Developer Academy untuk mendalami Swift dan iOS.',
+    en: 'I’m a Software Developer focused on React, building responsive and scalable interfaces that follow modern UX standards. A graduate of Atma Jaya Yogyakarta University (Cum Laude), I’m adaptable and enjoy mentoring younger students. This year, alongside my role at PT Mitra Solusi Telematika, I’m also a learner at Apple Developer Academy, growing in Swift and iOS.',
+    id: 'Saya Software Developer yang berfokus pada React, membangun antarmuka responsif dan skalabel sesuai standar UX modern. Lulusan Universitas Atma Jaya Yogyakarta (Cum Laude), saya mudah beradaptasi dan senang membimbing adik-adik tingkat. Tahun ini, selain bekerja di PT Mitra Solusi Telematika, saya juga menjadi learner di Apple Developer Academy untuk mendalami Swift dan iOS.',
   },
   'about.h1': { en: 'B.Sc. Computer Science · GPA 3.83', id: 'S.Kom. Ilmu Komputer · IPK 3.83' },
-  'about.h2': { en: 'Apple Developer Academy 2026', id: 'Apple Developer Academy 2026' },
+  'about.h2': { en: 'Apple Developer Academy Learner 2026', id: 'Learner Apple Developer Academy 2026' },
   'about.h3': { en: 'CIMB Niaga Scholarship Awardee', id: 'Penerima Beasiswa CIMB Niaga' },
 
   'work.tag': { en: 'Projects', id: 'Proyek' },

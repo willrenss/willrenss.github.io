@@ -62,9 +62,12 @@ export type Education = { period: L10n; title: L10n; institution: L10n; descript
 export const education: Education[] = [
   {
     period: { en: 'Feb 2026 – Dec 2026', id: 'Feb 2026 – Des 2026' },
-    title: same('Swift & iOS Development'),
+    title: { en: 'Learner · Swift & iOS Development', id: 'Learner · Swift & iOS Development' },
     institution: same('Apple Developer Academy'),
-    description: { en: 'Specialized intensive program in Apple ecosystem development and iOS app creation', id: 'Program intensif khusus pengembangan ekosistem Apple dan pembuatan aplikasi iOS' },
+    description: {
+      en: 'Intensive program in Apple ecosystem development and iOS app creation, taken as a learner alongside my role at PT Mitra Solusi Telematika',
+      id: 'Program intensif pengembangan ekosistem Apple dan pembuatan aplikasi iOS, diikuti sebagai learner sambil tetap bekerja di PT Mitra Solusi Telematika',
+    },
   },
   {
     period: { en: 'Aug 2018 – Jan 2023', id: 'Agu 2018 – Jan 2023' },
