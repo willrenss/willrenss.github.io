@@ -28,6 +28,7 @@ export type Project = {
   windowPath?: string;
   slides: Slide[];
   footnote?: L10n;
+  liveUrl?: string;
   featured: boolean;
 };
 
@@ -209,6 +210,38 @@ export const projects: Project[] = [
       en: 'Screens recreated from the app’s Flutter UI with dummy data.',
       id: 'Tampilan dibuat ulang dari UI Flutter aplikasinya dengan data dummy.',
     },
+    featured: false,
+  },
+  {
+    slug: 'dolan-travel',
+    name: 'Dolan Travel',
+    year: 2021,
+    platform: { en: 'WEB · COMPETITION WINNER', id: 'WEB · JUARA LOMBA' },
+    categories: ['web'],
+    logo: { kind: 'tile', src: asset('projects/logo-dolan.svg') },
+    tagline: { en: 'Competition-winning travel planner website.', id: 'Website perencana perjalanan, juara lomba.' },
+    description: {
+      en: 'A travel planning website built for a competition, where it won. Visitors pick a destination, date and budget to book a trip, browse recommended destinations, see the services on offer (travel plans, accommodation and travel protection) and read testimonials.',
+      id: 'Website perencana perjalanan yang dibuat untuk lomba dan berhasil menang. Pengunjung memilih destinasi, tanggal, dan budget untuk memesan perjalanan, melihat rekomendasi destinasi, layanan yang ditawarkan (rencana perjalanan, akomodasi, dan proteksi perjalanan), serta membaca testimoni.',
+    },
+    stack: ['Vue 2', 'Vuex', 'Vue Router', 'Tailwind CSS', 'AOS', 'Globe.gl'],
+    highlights: [
+      { en: 'Won the competition it was built for', id: 'Menang di lomba yang diikuti' },
+      { en: 'Booking bar with destination, date and budget, plus a destination carousel', id: 'Form booking dengan destinasi, tanggal, dan budget, serta carousel destinasi' },
+      { en: 'Built with a team of three; I was the main contributor', id: 'Dibuat bersama tim bertiga; saya kontributor utama' },
+    ],
+    device: 'browser',
+    windowPath: 'dolan-travel / home',
+    slides: [
+      { label: { en: 'Home', id: 'Beranda' }, src: asset('projects/dolan-1.jpg'), path: 'dolan-travel / home' },
+      { label: { en: 'Highlights', id: 'Sorotan' }, src: asset('projects/dolan-2.jpg'), path: 'dolan-travel / home' },
+      { label: { en: 'Destinations', id: 'Destinasi' }, src: asset('projects/dolan-3.jpg'), path: 'dolan-travel / home' },
+      { label: { en: 'Services', id: 'Layanan' }, src: asset('projects/dolan-4.jpg'), path: 'dolan-travel / home' },
+      { label: { en: 'Testimonials', id: 'Testimoni' }, src: asset('projects/dolan-5.jpg'), path: 'dolan-travel / home' },
+      { label: { en: 'About', id: 'Tentang' }, src: asset('projects/dolan-6.jpg'), path: 'dolan-travel / about' },
+    ],
+    footnote: { en: 'Screens from the live site.', id: 'Tampilan dari situs live.' },
+    liveUrl: 'https://fedtravel.vercel.app',
     featured: false,
   },
   {

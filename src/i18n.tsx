@@ -98,6 +98,7 @@ const strings = {
   'viewer.slides': { en: 'Screens', id: 'Layar' },
   'viewer.noScreens': { en: 'Screens for this project are not published yet.', id: 'Tampilan layar proyek ini belum dipublikasikan.' },
   'viewer.github': { en: 'View on GitHub', id: 'Lihat di GitHub' },
+  'viewer.live': { en: 'Visit live site ↗', id: 'Kunjungi situs ↗' },
 
   'nf.title': { en: 'Page not found', id: 'Halaman tidak ditemukan' },
   'nf.desc': { en: 'The page you are looking for does not exist.', id: 'Halaman yang kamu cari tidak ada.' },

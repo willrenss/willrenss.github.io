@@ -150,6 +150,11 @@ export function ProjectPage() {
                   <li key={s}>{s}</li>
                 ))}
               </ul>
+              {project.liveUrl && (
+                <a className="btn btn--primary btn--default info__live" href={project.liveUrl} target="_blank" rel="noreferrer">
+                  {t('viewer.live')}
+                </a>
+              )}
             </div>
             {project.highlights.length > 0 && (
               <div className="info__highlights">

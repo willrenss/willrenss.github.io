@@ -1677,6 +1677,10 @@ button.tag--outline:hover {
   font-weight: 600;
   color: var(--color-text-heading);
 }
+.info__live {
+  align-self: flex-start;
+  margin-top: 6px;
+}
 .info__highlights {
   flex: none;
   width: 380px;
