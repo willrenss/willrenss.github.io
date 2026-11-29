@@ -1,0 +1,82 @@
+/* Generated from the Figma variable collections: Color (Light, Dark), Spacing, Radius, typography styles. */
+:root {
+  /* Spacing */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-96: 96px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* Effects */
+  --shadow-card: 0 12px 32px rgba(20, 18, 18, 0.08);
+
+  /* Typography */
+  --font: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+/* Color · Light */
+:root,
+[data-theme='light'] {
+  --color-bg-page: #eeefec;
+  --color-bg-surface: #fbfbf9;
+  --color-bg-muted: #e2e3de;
+  --color-bg-accent: #56755c;
+  --color-bg-accent-soft: #dde5d8;
+  --color-bg-accent-faint: #edf1ea;
+  --color-bg-accent-deep: #2f4a36;
+  --color-bg-dark: #141313;
+  --color-bg-highlight: #c99a62;
+  --color-bg-icon-tile: #eeefec;
+  --color-text-heading: #141313;
+  --color-text-body: #4a4c47;
+  --color-text-muted: #7c7f78;
+  --color-text-accent: #56755c;
+  --color-text-on-accent: #ffffff;
+  --color-text-on-dark: #f2f2ee;
+  --color-text-on-dark-muted: #b9bbb4;
+  --color-text-on-highlight: #141313;
+  --color-text-on-accent-soft: #2f4a36;
+  --color-border-default: #d3d4ce;
+  --color-border-strong: #141313;
+  --color-border-accent: #56755c;
+  color-scheme: light;
+}
+
+/* Color · Dark */
+[data-theme='dark'] {
+  --color-bg-page: #0e1210;
+  --color-bg-surface: #161c19;
+  --color-bg-muted: #1b221f;
+  --color-bg-accent: #7fa88a;
+  --color-bg-accent-soft: #223229;
+  --color-bg-accent-faint: #18221c;
+  --color-bg-accent-deep: #1e3326;
+  --color-bg-dark: #070a08;
+  --color-bg-highlight: #d2a66f;
+  --color-bg-icon-tile: #e9ece8;
+  --color-text-heading: #f2f2ee;
+  --color-text-body: #b9bbb4;
+  --color-text-muted: #8a8d86;
+  --color-text-accent: #8db596;
+  --color-text-on-accent: #0e1210;
+  --color-text-on-dark: #f2f2ee;
+  --color-text-on-dark-muted: #b9bbb4;
+  --color-text-on-highlight: #141313;
+  --color-text-on-accent-soft: #bfd8c5;
+  --color-border-default: #2a322e;
+  --color-border-strong: #f2f2ee;
+  --color-border-accent: #8db596;
+  --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}

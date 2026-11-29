@@ -1,0 +1,306 @@
+import type { L10n } from '../i18n';
+
+export const asset = (p: string) => `${import.meta.env.BASE_URL}assets/${p}`;
+
+export type Category = 'web' | 'mobile' | 'fullstack';
+
+export type Logo =
+  | { kind: 'wide'; src: string } // wide wordmark on a white tile (Trakindo)
+  | { kind: 'tile'; src: string } // square app icon filling the tile
+  | { kind: 'mark'; src: string; bg: string } // small mark centered on a coloured tile
+  | { kind: 'letter'; letter: string };
+
+export type Slide = { label: L10n; src?: string };
+
+export type Project = {
+  slug: string;
+  name: string;
+  year: number;
+  platform: L10n; // shown in the eyebrow: FEATURED · WEB · 2025
+  categories: Category[];
+  logo: Logo;
+  tagline: L10n; // one line on the wheel preview card
+  description: L10n;
+  stack: string[];
+  highlights: L10n[];
+  device: 'browser' | 'phone' | 'none';
+  windowPath?: string;
+  slides: Slide[];
+  footnote?: L10n;
+  featured: boolean;
+};
+
+const trakindo: Logo = { kind: 'wide', src: asset('projects/logo-trakindo.png') };
+
+// Wheel order: starts at Digital Insight; cyclic, so SeaSeek and Nowi sit above it.
+export const projects: Project[] = [
+  {
+    slug: 'digital-insight',
+    name: 'Digital Insight',
+    year: 2025,
+    platform: { en: 'WEB', id: 'WEB' },
+    categories: ['web'],
+    logo: trakindo,
+    tagline: {
+      en: 'Internal insight platform for market & sales teams.',
+      id: 'Platform insight internal untuk tim market & sales.',
+    },
+    description: {
+      en: 'An internal insight platform for market and sales teams: industry insights publications, marketing & sales reporting newsletters, company and project directories, with role-based access.',
+      id: 'Platform insight internal untuk tim market dan sales: publikasi industry insights, newsletter marketing & sales reporting, direktori perusahaan dan proyek, dengan akses berbasis peran.',
+    },
+    stack: ['React', 'Vite', '.NET 8', 'SQL Server', 'Azure AD'],
+    highlights: [
+      { en: 'Custom rich-text editor built on TipTap for publications and newsletters', id: 'Editor rich-text khusus berbasis TipTap untuk publikasi dan newsletter' },
+      { en: 'Role-based access with Azure AD single sign-on', id: 'Akses berbasis peran dengan single sign-on Azure AD' },
+      { en: 'Company & project directories with advanced search and Excel export', id: 'Direktori perusahaan & proyek dengan pencarian lanjutan dan ekspor Excel' },
+    ],
+    device: 'browser',
+    windowPath: 'digital-insight / dashboard',
+    slides: [
+      { label: { en: 'Dashboard', id: 'Dasbor' }, src: asset('projects/di-1.png') },
+      { label: { en: 'Project Directory', id: 'Direktori Proyek' }, src: asset('projects/di-2.png') },
+      { label: { en: 'Updates', id: 'Pembaruan' }, src: asset('projects/di-3.png') },
+      { label: { en: 'Reports', id: 'Laporan' }, src: asset('projects/di-4.png') },
+    ],
+    footnote: { en: 'Screens are recreated with dummy data. Source is private.', id: 'Tampilan dibuat ulang dengan data dummy. Kode sumber privat.' },
+    featured: true,
+  },
+  {
+    slug: 'cost-base-unit',
+    name: 'Cost Base Unit',
+    year: 2025,
+    platform: { en: 'WEB', id: 'WEB' },
+    categories: ['web'],
+    logo: trakindo,
+    tagline: {
+      en: 'Cost calculation with a request and release workflow.',
+      id: 'Kalkulasi biaya dengan alur request dan release.',
+    },
+    description: {
+      en: 'A cost base unit calculation platform: master data for prices, duties, hedging and insurance, a request and release workflow, with PDF and Excel export.',
+      id: 'Platform kalkulasi cost base unit: master data harga, bea, hedging, dan asuransi, alur request dan release, dengan ekspor PDF dan Excel.',
+    },
+    stack: ['React', 'Redux', '.NET 8', 'AWS Lambda', 'SQL Server'],
+    highlights: [
+      { en: 'Dynamic calculation engine: price, duties, insurance, hedging and handling rolled into one cost base', id: 'Mesin kalkulasi dinamis: harga, bea, asuransi, hedging, dan handling digabung jadi satu cost base' },
+      { en: 'Request-to-release approval workflow with status tracking', id: 'Alur persetujuan request-to-release dengan pelacakan status' },
+      { en: 'PDF and Excel export of every calculation', id: 'Ekspor PDF dan Excel untuk setiap kalkulasi' },
+    ],
+    device: 'browser',
+    windowPath: 'cbu / dashboard',
+    slides: [
+      { label: { en: 'Dashboard', id: 'Dasbor' }, src: asset('projects/cbu-1.png') },
+      { label: { en: 'Calculation', id: 'Kalkulasi' }, src: asset('projects/cbu-2.png') },
+    ],
+    footnote: { en: 'Screens are recreated with dummy data. Source is private.', id: 'Tampilan dibuat ulang dengan data dummy. Kode sumber privat.' },
+    featured: true,
+  },
+  {
+    slug: 'ormawa',
+    name: 'Ormawa',
+    year: 2024,
+    platform: { en: 'WEB', id: 'WEB' },
+    categories: ['web'],
+    logo: { kind: 'mark', src: asset('projects/logo-ormawa.png'), bg: 'var(--color-bg-icon-tile)' },
+    tagline: { en: 'Web project built with Vue 3 and Laravel.', id: 'Proyek web dengan Vue 3 dan Laravel.' },
+    description: { en: 'Web project built with Vue 3 and Laravel.', id: 'Proyek web yang dibangun dengan Vue 3 dan Laravel.' },
+    stack: ['Vue 3', 'Laravel'],
+    highlights: [],
+    device: 'none',
+    slides: [],
+    featured: false,
+  },
+  {
+    slug: 'binus-zoom',
+    name: 'Binus Zoom',
+    year: 2023,
+    platform: { en: 'WEB', id: 'WEB' },
+    categories: ['web'],
+    logo: { kind: 'letter', letter: 'B' },
+    tagline: { en: 'Web project built with ASP.NET and SQL Server.', id: 'Proyek web dengan ASP.NET dan SQL Server.' },
+    description: { en: 'Web project built with ASP.NET, Bootstrap and SQL Server.', id: 'Proyek web yang dibangun dengan ASP.NET, Bootstrap, dan SQL Server.' },
+    stack: ['ASP.NET', 'Bootstrap', 'SQL Server'],
+    highlights: [],
+    device: 'none',
+    slides: [],
+    featured: false,
+  },
+  {
+    slug: 'cherry-ticket',
+    name: 'Cherry Ticket',
+    year: 2022,
+    platform: { en: 'FULLSTACK', id: 'FULLSTACK' },
+    categories: ['fullstack'],
+    logo: { kind: 'letter', letter: 'C' },
+    tagline: { en: 'Fullstack project: Vue.js, Laravel and Flutter.', id: 'Proyek fullstack: Vue.js, Laravel, dan Flutter.' },
+    description: { en: 'Fullstack project built with Vue.js, Laravel and Flutter.', id: 'Proyek fullstack yang dibangun dengan Vue.js, Laravel, dan Flutter.' },
+    stack: ['Vue.js', 'Laravel', 'Flutter'],
+    highlights: [],
+    device: 'none',
+    slides: [],
+    featured: false,
+  },
+  {
+    slug: 'siatma-mobile',
+    name: 'Siatma Mobile',
+    year: 2021,
+    platform: { en: 'MOBILE', id: 'MOBILE' },
+    categories: ['mobile'],
+    logo: { kind: 'letter', letter: 'S' },
+    tagline: { en: 'Mobile project: Flutter with ASP.NET Core.', id: 'Proyek mobile: Flutter dengan ASP.NET Core.' },
+    description: { en: 'Mobile project built with Flutter, ASP.NET Core and SQL Server.', id: 'Proyek mobile yang dibangun dengan Flutter, ASP.NET Core, dan SQL Server.' },
+    stack: ['Flutter', 'ASP.NET Core', 'SQL Server'],
+    highlights: [],
+    device: 'none',
+    slides: [],
+    featured: false,
+  },
+  {
+    slug: 'ckb-logistics',
+    name: 'CKB Logistics',
+    year: 2026,
+    platform: { en: 'MOBILE', id: 'MOBILE' },
+    categories: ['mobile', 'fullstack'],
+    logo: { kind: 'mark', src: asset('projects/logo-ckb.png'), bg: '#29382e' },
+    tagline: { en: 'Driver app for delivery updates and trip plan scans.', id: 'Aplikasi driver untuk update pengiriman dan scan trip plan.' },
+    description: {
+      en: 'A mobile e-tracking app for logistics drivers: scan a trip plan QR code, create jobs, and update each delivery leg step by step from release to departure to arrival, backed by a service that syncs with the back-office systems.',
+      id: 'Aplikasi e-tracking mobile untuk driver logistik: scan QR trip plan, buat job, dan update setiap leg pengiriman langkah demi langkah dari release, keberangkatan, hingga kedatangan, didukung layanan yang tersinkron dengan sistem back-office.',
+    },
+    stack: ['Flutter', 'Dart', 'Node.js', 'Express', 'SQL Server'],
+    highlights: [
+      { en: 'Step-by-step delivery updates with swipe actions and item-count checks on arrival', id: 'Update pengiriman bertahap dengan aksi swipe dan cek jumlah barang saat tiba' },
+      { en: 'QR scan of trip plans and job creation from the field', id: 'Scan QR trip plan dan pembuatan job langsung dari lapangan' },
+      { en: 'Node.js service syncing trip legs from Ramco ERP, with evidence upload and WMS lookups', id: 'Layanan Node.js yang menyinkronkan trip leg dari Ramco ERP, dengan unggah bukti dan lookup WMS' },
+    ],
+    device: 'phone',
+    windowPath: 'ckb-logistics / shipment-update',
+    slides: [
+      { label: { en: 'Shipment Update', id: 'Update Pengiriman' }, src: asset('projects/ckb-1.png') },
+      { label: { en: 'Jobs', id: 'Job' }, src: asset('projects/ckb-2.png') },
+      { label: { en: 'Scan QR', id: 'Scan QR' }, src: asset('projects/ckb-3.png') },
+      { label: { en: 'Arrival', id: 'Kedatangan' }, src: asset('projects/ckb-4.png') },
+    ],
+    footnote: { en: 'Design screens with sample data. Source is private.', id: 'Tampilan desain dengan data contoh. Kode sumber privat.' },
+    featured: true,
+  },
+  {
+    slug: 'kost-simulator',
+    name: 'Kost Simulator',
+    year: 2026,
+    platform: { en: 'IOS & MACOS', id: 'IOS & MACOS' },
+    categories: ['mobile'],
+    logo: { kind: 'tile', src: asset('projects/logo-kost.png') },
+    tagline: { en: 'Cozy room decorator with live weather and a focus timer.', id: 'Dekorasi kamar kost dengan cuaca langsung dan focus timer.' },
+    description: {
+      en: 'A cozy little kost room that is all yours: decorate it your way, watch the weather and time of day change outside the window, and study alongside a focus timer.',
+      id: 'Kamar kost mungil yang sepenuhnya milikmu: dekorasi sesukamu, lihat cuaca dan waktu berganti di luar jendela, dan belajar ditemani focus timer.',
+    },
+    stack: ['Swift', 'SwiftUI', 'SceneKit', 'AVFoundation'],
+    highlights: [
+      { en: 'Furniture catalog and free-form room layout, saved on the device', id: 'Katalog furnitur dan tata letak kamar bebas, tersimpan di perangkat' },
+      { en: 'Live weather and day-night cycle rendered in the 3D room', id: 'Cuaca langsung dan siklus siang-malam di dalam kamar 3D' },
+      { en: 'Focus timer with notifications and ambient music', id: 'Focus timer dengan notifikasi dan musik ambient' },
+    ],
+    device: 'browser',
+    windowPath: 'kost-simulator / welcome',
+    slides: [
+      { label: { en: 'Welcome', id: 'Sambutan' }, src: asset('projects/kost-1.jpg') },
+      { label: { en: 'Room', id: 'Kamar' }, src: asset('projects/kost-2.jpg') },
+      { label: { en: 'Layout', id: 'Tata letak' }, src: asset('projects/kost-3.jpg') },
+      { label: { en: 'Furniture', id: 'Furnitur' }, src: asset('projects/kost-4.jpg') },
+    ],
+    footnote: { en: 'Screenshots from the App Store listing.', id: 'Screenshot dari halaman App Store.' },
+    featured: true,
+  },
+  {
+    slug: 'lectio',
+    name: 'Lectio',
+    year: 2026,
+    platform: { en: 'IOS', id: 'IOS' },
+    categories: ['mobile'],
+    logo: { kind: 'tile', src: asset('projects/logo-lectio.png') },
+    tagline: { en: 'Reading companion with a character relationship map.', id: 'Teman membaca dengan peta relasi karakter.' },
+    description: {
+      en: 'A reading companion for tracking books, characters and how they relate: browse your saved books, map characters and their relationships on a canvas, and keep detailed notes for each one.',
+      id: 'Teman membaca untuk mencatat buku, karakter, dan relasinya: jelajahi buku tersimpan, petakan karakter dan hubungannya di kanvas, dan simpan catatan detail untuk setiap karakter.',
+    },
+    stack: ['Swift', 'SwiftUI', 'SQLite.swift', 'PhotosUI'],
+    highlights: [
+      { en: 'Draggable character map with relationship lines', id: 'Peta karakter yang bisa digeser dengan garis relasi' },
+      { en: 'Character details with description, traits and interacted characters', id: 'Detail karakter dengan deskripsi, sifat, dan karakter yang berinteraksi' },
+      { en: 'Local SQLite storage for books and characters', id: 'Penyimpanan SQLite lokal untuk buku dan karakter' },
+    ],
+    device: 'phone',
+    windowPath: 'lectio / saved-books',
+    // Screens use third-party sample photos and stay unpublished until replaced with neutral content.
+    slides: [
+      { label: { en: 'Saved Books', id: 'Buku Tersimpan' } },
+      { label: { en: 'Character Map', id: 'Peta Karakter' } },
+      { label: { en: 'Character Details', id: 'Detail Karakter' } },
+      { label: { en: 'Traits & Notes', id: 'Sifat & Catatan' } },
+    ],
+    featured: true,
+  },
+  {
+    slug: 'nowi',
+    name: 'Nowi',
+    year: 2026,
+    platform: { en: 'IOS', id: 'IOS' },
+    categories: ['mobile', 'fullstack'],
+    logo: { kind: 'tile', src: asset('projects/logo-nowi.png') },
+    tagline: { en: 'Event-gated proximity discovery with GPS check-in.', id: 'Discovery berbasis acara dengan check-in GPS.' },
+    description: {
+      en: 'Event-gated proximity social discovery: find events on a map, check in once you are at the venue, and see who else is there, with no public profiles and no rejection.',
+      id: 'Social discovery berbasis kedekatan yang dibatasi acara: temukan acara di peta, check-in saat sudah di lokasi, dan lihat siapa saja yang ada di sana, tanpa profil publik dan tanpa penolakan.',
+    },
+    stack: ['Swift', 'SwiftUI', 'Vapor', 'PostgreSQL', 'Redis'],
+    highlights: [
+      { en: 'Event discovery with map search, trending lists and bookmarks', id: 'Discovery acara dengan pencarian peta, daftar trending, dan bookmark' },
+      { en: 'Check-in gated by GPS: radar only turns on within 500 m of the venue', id: 'Check-in dibatasi GPS: radar hanya aktif dalam radius 500 m dari lokasi' },
+      { en: 'BLE radar and UWB ranging once two people match', id: 'Radar BLE dan UWB ranging setelah dua orang cocok' },
+    ],
+    device: 'phone',
+    windowPath: 'nowi / map',
+    // Screens use third-party event posters and stay unpublished until replaced with neutral content.
+    slides: [
+      { label: { en: 'Map', id: 'Peta' } },
+      { label: { en: 'Search', id: 'Cari' } },
+      { label: { en: 'Event Detail', id: 'Detail Acara' } },
+      { label: { en: 'Check-in', id: 'Check-in' } },
+    ],
+    featured: true,
+  },
+  {
+    slug: 'seaseek',
+    name: 'SeaSeek',
+    year: 2026,
+    platform: { en: 'IOS', id: 'IOS' },
+    categories: ['mobile'],
+    logo: { kind: 'tile', src: asset('projects/logo-seaseek.png') },
+    tagline: { en: 'Offline fish recognition for 122 species.', id: 'Pengenalan ikan offline untuk 122 spesies.' },
+    description: {
+      en: 'An offline app that recognises fish and aquarium animals from the camera and shows kid-friendly facts. Players explore zones on an island map, collect animal cards and fill a scrapbook.',
+      id: 'Aplikasi offline yang mengenali ikan dan hewan akuarium dari kamera dan menampilkan fakta ramah anak. Pemain menjelajahi zona di peta pulau, mengoleksi kartu hewan, dan mengisi scrapbook.',
+    },
+    stack: ['Swift', 'SwiftUI', 'SwiftData', 'Core ML', 'Vision', 'PyTorch'],
+    highlights: [
+      { en: 'On-device Core ML recognition, trained on a custom dataset of 122 species', id: 'Pengenalan Core ML di perangkat, dilatih dengan dataset khusus 122 spesies' },
+      { en: 'Gamified journeys: island map, zones, quests and a collection of cards', id: 'Perjalanan bergaya game: peta pulau, zona, misi, dan koleksi kartu' },
+      { en: 'Accessibility work: VoiceOver and Large Text support', id: 'Aksesibilitas: dukungan VoiceOver dan Large Text' },
+    ],
+    device: 'phone',
+    windowPath: 'seaseek / home',
+    slides: [
+      { label: { en: 'Home', id: 'Beranda' }, src: asset('projects/seaseek-1.png') },
+      { label: { en: 'Island Map', id: 'Peta Pulau' }, src: asset('projects/seaseek-2.png') },
+      { label: { en: 'Collection', id: 'Koleksi' }, src: asset('projects/seaseek-3.png') },
+      { label: { en: 'Catch', id: 'Tangkapan' }, src: asset('projects/seaseek-4.png') },
+    ],
+    footnote: { en: 'App Store screenshots. Built with a team (product manager and UI designer).', id: 'Screenshot App Store. Dibangun bersama tim (product manager dan UI designer).' },
+    featured: true,
+  },
+];
+
+export const projectBySlug = (slug: string) => projects.find((p) => p.slug === slug);
