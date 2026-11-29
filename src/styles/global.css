@@ -106,6 +106,34 @@ button {
   padding-inline: max(var(--gutter), calc((100% - var(--content)) / 2));
 }
 
+/* ---------- motion ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+.route-fade {
+  animation: route-in 0.45s ease both;
+}
+@keyframes route-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 /* ---------- type scale (Figma text styles) ---------- */
 .display-xl {
   font-size: clamp(44px, 5.6vw, 80px);

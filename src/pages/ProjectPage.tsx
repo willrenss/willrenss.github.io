@@ -77,7 +77,7 @@ export function ProjectPage() {
   return (
     <main className="viewer" id="main">
       <div className="viewer__header">
-        <Link to="/#work" className="viewer__back">
+        <Link to="/" state={{ section: 'work' }} className="viewer__back">
           {t('viewer.back')}
         </Link>
         <span className="viewer__crumb">{t('viewer.label')}</span>

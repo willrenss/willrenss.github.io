@@ -26,7 +26,7 @@ export function Hero() {
       <div className="hero__visual">
         <img className="hero__brush hero__brush--light" src={asset('brush.svg')} alt="" aria-hidden="true" width={683} height={591} />
         <img className="hero__brush hero__brush--dark" src={asset('brush-dark.svg')} alt="" aria-hidden="true" width={683} height={591} />
-        <img className="hero__photo" src={asset('profile.png')} alt={t('hero.photoAlt')} width={430} height={576} fetchPriority="high" />
+        <img className="hero__photo" src={asset('profile.png')} alt={t('hero.photoAlt')} width={430} height={576} {...{ fetchpriority: 'high' }} />
         <a className="hero__scroll" href="#stats">
           {t('hero.scroll')}
         </a>

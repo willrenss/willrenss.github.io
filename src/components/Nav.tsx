@@ -72,7 +72,7 @@ export function Nav() {
 
   useEffect(() => setOpen(false), [pathname]);
 
-  const href = (id: string) => (onHome ? `#${id}` : `/#${id}`);
+  const href = (id: string) => `#${id}`;
 
   return (
     <header className={`nav ${scrolled ? 'nav--scrolled' : ''}`}>
@@ -99,7 +99,7 @@ export function Nav() {
                     {t(l.key)}
                   </a>
                 ) : (
-                  <Link className="nav__link" to={href(l.id)}>
+                  <Link className="nav__link" to="/" state={{ section: l.id }}>
                     {t(l.key)}
                   </Link>
                 )}
@@ -116,7 +116,7 @@ export function Nav() {
             {t('nav.contact')}
           </a>
         ) : (
-          <Link className="btn btn--primary btn--default nav__cta" to="/#contact">
+          <Link className="btn btn--primary btn--default nav__cta" to="/" state={{ section: 'contact' }}>
             {t('nav.contact')}
           </Link>
         )}
