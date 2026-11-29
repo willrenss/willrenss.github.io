@@ -149,10 +149,12 @@ export function Work() {
     return () => ro.disconnect();
   }, []);
 
+  // Open on Digital Insight (as in the design) when it is in the current list.
   useEffect(() => {
-    targetRef.current = 0;
-    setDirect(0);
-  }, [filter, setDirect, targetRef]);
+    const start = Math.max(0, list.findIndex((p) => p.slug === 'digital-insight'));
+    targetRef.current = start;
+    setDirect(start);
+  }, [list, setDirect, targetRef]);
 
   const move = useCallback((delta: number) => goTo(Math.round(targetRef.current) + delta), [goTo, targetRef]);
   const select = useCallback(

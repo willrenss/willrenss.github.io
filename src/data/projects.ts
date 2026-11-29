@@ -34,8 +34,8 @@ export type Project = {
 
 const trakindo: Logo = { kind: 'wide', src: asset('projects/logo-trakindo.png') };
 
-// Wheel order: starts at Digital Insight; cyclic, so SeaSeek and Nowi sit above it.
-export const projects: Project[] = [
+// Listed newest first (by year). The wheel opens on Digital Insight.
+const allProjects: Project[] = [
   {
     slug: 'digital-insight',
     name: 'Digital Insight',
@@ -390,5 +390,8 @@ export const projects: Project[] = [
     featured: true,
   },
 ];
+
+// Sort is stable, so projects from the same year keep their order above.
+export const projects = [...allProjects].sort((a, b) => b.year - a.year);
 
 export const projectBySlug = (slug: string) => projects.find((p) => p.slug === slug);
