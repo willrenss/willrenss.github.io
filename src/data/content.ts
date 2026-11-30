@@ -148,7 +148,7 @@ export const skillGroups: SkillGroup[] = [
   {
     title: { en: 'Tools & craft', id: 'Tools & keahlian' },
     summary: 'Git, GitHub, Figma, Postman, Azure, UI/UX design.',
-    icons: [icon(15, 'Git'), icon(16, 'GitHub'), icon(17, 'Figma'), icon(18, 'Postman'), icon(19, 'Azure')],
+    icons: [icon(15, 'Git'), icon(16, 'GitHub'), icon(17, 'Figma'), { src: asset('skills/postman.svg'), name: 'Postman' }, icon(19, 'Azure')],
   },
 ];
 
