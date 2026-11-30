@@ -8,7 +8,6 @@ export function Hero() {
   return (
     <section className="hero" id="home" aria-labelledby="hero-title">
       <div className="hero__text">
-        <Tag>{t('hero.tag')}</Tag>
         <h1 className="display-xl" id="hero-title">
           {t('hero.title1')}
           <span className="text-accent">{t('hero.title2')}</span>
@@ -69,7 +68,6 @@ export function About() {
   return (
     <section className="about" id="about" aria-labelledby="about-title">
       <div className="about__left">
-        <Tag>{t('about.tag')}</Tag>
         <h2 className="h2" id="about-title">
           {t('about.title')}
         </h2>

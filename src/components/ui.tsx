@@ -48,10 +48,9 @@ export function Tag({ variant = 'soft', children }: { variant?: 'soft' | 'outlin
 }
 
 /* Section Heading · Figma component 2:91 */
-export function SectionHeading({ eyebrow, title, description, id }: { eyebrow: string; title: string; description?: string; id?: string }) {
+export function SectionHeading({ title, description, id }: { eyebrow?: string; title: string; description?: string; id?: string }) {
   return (
     <div className="section-heading">
-      <Tag>{eyebrow}</Tag>
       <h2 className="h2" id={id}>
         {title}
       </h2>
