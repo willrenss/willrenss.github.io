@@ -201,7 +201,7 @@ export function Contact() {
         <p className="body-lg">{t('contact.desc')}</p>
         <div className="social-links">
           <SocialLink href={`mailto:${contact.email}`} label={`Email · ${contact.email}`} icon={asset('icons/mail.svg')} />
-          <SocialLink href={contact.phoneHref} label={`Phone · ${contact.phone}`} icon={asset('icons/phone.svg')} />
+          <SocialLink href={contact.whatsappHref} label={`WhatsApp · ${contact.phone}`} icon={asset('icons/whatsapp.svg')} />
           <SocialLink href={contact.linkedin} label="LinkedIn" icon={asset('icons/linkedin.svg')} />
           <SocialLink href={contact.github} label="GitHub" icon={asset('icons/github.svg')} />
         </div>

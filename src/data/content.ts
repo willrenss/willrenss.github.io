@@ -7,6 +7,7 @@ export const contact = {
   email: 'wlourensius@gmail.com',
   phone: '+62 813 4680 0553',
   phoneHref: 'tel:+6281346800553',
+  whatsappHref: 'https://wa.me/6281346800553',
   github: 'https://github.com/willrenss',
   githubLabel: 'github.com/willrenss',
   linkedin: 'https://www.linkedin.com/in/willrens',

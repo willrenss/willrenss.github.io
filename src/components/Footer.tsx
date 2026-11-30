@@ -7,7 +7,7 @@ export function Footer() {
   const { t } = useI18n();
   const items = [
     { href: `mailto:${contact.email}`, label: `Email · ${contact.email}`, icon: 'icons/mail.svg' },
-    { href: contact.phoneHref, label: `Phone · ${contact.phone}`, icon: 'icons/phone.svg' },
+    { href: contact.whatsappHref, label: `WhatsApp · ${contact.phone}`, icon: 'icons/whatsapp.svg' },
     { href: contact.github, label: `GitHub · ${contact.githubLabel}`, icon: 'icons/github.svg' },
     { href: contact.linkedin, label: `LinkedIn · ${contact.linkedinLabel}`, icon: 'icons/linkedin.svg' },
   ];
