@@ -29,6 +29,7 @@ export type Project = {
   slides: Slide[];
   footnote?: L10n;
   liveUrl?: string;
+  links?: { label: L10n; url: string }[]; // several external links (e.g. a web app and a mobile demo)
   appStoreUrl?: string; // official App Store listing (shows the Download on the App Store badge)
   featured: boolean;
 };
@@ -189,9 +190,13 @@ const allProjects: Project[] = [
       { label: { en: 'Mobile · Transaction', id: 'Mobile · Transaksi' }, src: asset('projects/cherry-mobile-4.jpg'), device: 'phone', path: 'cherry-ticket-mobile / transaction' },
     ],
     footnote: {
-      en: 'Web screens from the live site. Mobile screens recreated from the Flutter UI with dummy data.',
-      id: 'Tampilan web dari situs live. Tampilan mobile dibuat ulang dari UI Flutter dengan data dummy.',
+      en: 'Web screens from the live site. The mobile demo is recreated from the Flutter UI and runs on dummy data (sign in with the pre-filled demo account); it is not the official app.',
+      id: 'Tampilan web dari situs live. Demo mobile dibuat ulang dari UI Flutter dan berjalan dengan data dummy (masuk dengan akun demo yang sudah terisi); bukan aplikasi resmi.',
     },
+    links: [
+      { label: { en: 'Open web app ↗', id: 'Buka aplikasi web ↗' }, url: 'https://cherry-ticket-web.vercel.app' },
+      { label: { en: 'Try mobile demo ↗', id: 'Coba demo mobile ↗' }, url: 'https://cherry-ticket-mobile-demo.vercel.app' },
+    ],
     featured: false,
   },
   {

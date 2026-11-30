@@ -155,6 +155,15 @@ export function ProjectPage() {
                   <img src={asset(`badges/app-store-${lang}.svg`)} alt="" width={132} height={44} />
                 </a>
               )}
+              {project.links && (
+                <div className="info__links">
+                  {project.links.map((l, i) => (
+                    <a key={l.url} className={`btn ${i === 0 ? 'btn--primary' : 'btn--outline'} btn--default`} href={l.url} target="_blank" rel="noreferrer">
+                      {tr(l.label)}
+                    </a>
+                  ))}
+                </div>
+              )}
               {project.liveUrl && (
                 <a className="btn btn--primary btn--default info__live" href={project.liveUrl} target="_blank" rel="noreferrer">
                   {t('viewer.live')}
