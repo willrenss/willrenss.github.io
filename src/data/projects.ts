@@ -33,6 +33,7 @@ export type Project = {
   team?: string[]; // everyone who built the project, shown under the tech stack
   appStoreUrl?: string; // official App Store listing (shows the Download on the App Store badge)
   featured: boolean;
+  demo?: boolean; // shown with a "Demo only" label (not a production service)
 };
 
 const trakindo: Logo = { kind: 'wide', src: asset('projects/logo-trakindo.png') };
@@ -162,6 +163,7 @@ const allProjects: Project[] = [
   },
   {
     slug: 'cherry-ticket',
+    demo: true,
     name: 'Cherry Ticket',
     year: 2022,
     platform: { en: 'FULLSTACK', id: 'FULLSTACK' },
@@ -267,6 +269,7 @@ const allProjects: Project[] = [
   },
   {
     slug: 'akb-korean-bbq',
+    demo: true,
     name: 'AKB Korean BBQ',
     year: 2021,
     platform: { en: 'FULLSTACK · COURSE PROJECT', id: 'FULLSTACK · TUGAS KULIAH' },
@@ -295,6 +298,7 @@ const allProjects: Project[] = [
   },
   {
     slug: 'hotel-alpha',
+    demo: true,
     name: 'Hotel Alpha',
     year: 2019,
     platform: { en: 'DESKTOP APP · WEB DEMO', id: 'APLIKASI DESKTOP · DEMO WEB' },

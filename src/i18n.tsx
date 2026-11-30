@@ -96,6 +96,8 @@ const strings = {
   'viewer.projects': { en: 'PROJECTS', id: 'PROYEK' },
   'viewer.highlights': { en: 'HIGHLIGHTS', id: 'SOROTAN' },
   'viewer.slides': { en: 'Screens', id: 'Layar' },
+  'viewer.demo': { en: 'DEMO ONLY', id: 'HANYA DEMO' },
+  'viewer.demoNote': { en: 'Demo only, not a production service.', id: 'Hanya demo, bukan layanan produksi.' },
   'viewer.noScreens': { en: 'Screens for this project are not published yet.', id: 'Tampilan layar proyek ini belum dipublikasikan.' },
   'viewer.github': { en: 'View on GitHub', id: 'Lihat di GitHub' },
   'viewer.live': { en: 'Visit live site ↗', id: 'Kunjungi situs ↗' },

@@ -72,7 +72,7 @@ export function ProjectPage() {
 
   const slide = project.slides[index];
   const hasShots = project.slides.some((s) => s.src);
-  const eyebrow = [project.featured ? t('work.featured') : null, tr(project.platform), project.year].filter(Boolean).join(' · ');
+  const eyebrow = [project.featured ? t('work.featured') : null, tr(project.platform), project.year, project.demo && !/DEMO/i.test(tr(project.platform)) ? 'DEMO' : null].filter(Boolean).join(' · ');
 
   return (
     <main className="viewer" id="main">
@@ -108,6 +108,7 @@ export function ProjectPage() {
                   <img src={asset('icons/win-yellow.svg')} width={10} height={10} alt="" />
                   <img src={asset('icons/win-green.svg')} width={10} height={10} alt="" />
                   <span>{slide.path ?? project.windowPath}</span>
+                  {project.demo && <span className="window__badge">{t('viewer.demo')}</span>}
                 </div>
                 {slideDevice(project, slide) === 'browser' ? (
                   <img className="window__slide" src={slide.src} alt={`${project.name} – ${tr(slide.label)}`} />
@@ -189,7 +190,12 @@ export function ProjectPage() {
               </div>
             )}
           </section>
-          {project.footnote && <p className="viewer__foot">{tr(project.footnote)}</p>}
+          {(project.footnote || project.demo) && (
+            <p className="viewer__foot">
+              {project.demo && `${t('viewer.demoNote')} `}
+              {project.footnote && tr(project.footnote)}
+            </p>
+          )}
         </div>
       </div>
     </main>
