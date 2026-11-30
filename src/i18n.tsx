@@ -37,8 +37,8 @@ const strings = {
     id: 'Saya software developer yang banyak bekerja dengan React. Saya lulusan Universitas Atma Jaya Yogyakarta (Cum Laude) dan senang membimbing adik-adik tingkat. Tahun ini, selain bekerja di PT Mitra Solusi Telematika, saya juga learner di Apple Developer Academy untuk belajar Swift dan iOS.',
   },
   'about.h1': { en: 'Bachelor of Computer Science · GPA 3.83', id: 'S.Kom. Informatika · IPK 3.83' },
-  'about.h2': { en: 'Apple Developer Academy Learner 2026', id: 'Learner Apple Developer Academy 2026' },
-  'about.h3': { en: 'CIMB Niaga Scholarship Awardee', id: 'Penerima Beasiswa CIMB Niaga' },
+  'about.h2': { en: 'Apple Developer Academy @Binus South Tangerang, Cohort 9', id: 'Apple Developer Academy @Binus Tangerang Selatan, Cohort 9' },
+  'about.h3': { en: 'CIMB Niaga Scholarship Awardee 2020', id: 'Penerima Beasiswa CIMB Niaga 2020' },
 
   'work.tag': { en: 'Projects', id: 'Proyek' },
   'work.title': { en: 'My work', id: 'Karya saya' },

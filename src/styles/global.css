@@ -264,6 +264,9 @@ button.tag {
 button.tag--outline:hover {
   border-color: var(--color-border-accent);
 }
+.about .tag--outline {
+  padding: var(--space-8) var(--space-16);
+}
 .chips {
   display: flex;
   flex-wrap: wrap;

@@ -63,10 +63,10 @@ export const education: Education[] = [
   {
     period: { en: 'Feb 2026 – Dec 2026', id: 'Feb 2026 – Des 2026' },
     title: { en: 'Learner · Swift & iOS Development', id: 'Learner · Swift & iOS Development' },
-    institution: same('Apple Developer Academy'),
+    institution: { en: 'Apple Developer Academy @Binus South Tangerang', id: 'Apple Developer Academy @Binus Tangerang Selatan' },
     description: {
-      en: 'Intensive program in Apple ecosystem development and iOS app creation, taken as a learner alongside my role at PT Mitra Solusi Telematika',
-      id: 'Program intensif pengembangan ekosistem Apple dan pembuatan aplikasi iOS, diikuti sebagai learner sambil tetap bekerja di PT Mitra Solusi Telematika',
+      en: 'Cohort 9. Intensive program in Apple ecosystem development and iOS app creation, taken as a learner alongside my role at PT Mitra Solusi Telematika',
+      id: 'Cohort 9. Program intensif pengembangan ekosistem Apple dan pembuatan aplikasi iOS, diikuti sebagai learner sambil tetap bekerja di PT Mitra Solusi Telematika',
     },
   },
   {
