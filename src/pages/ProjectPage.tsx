@@ -39,7 +39,7 @@ function PhonePlaceholder({ project }: { project: Project }) {
 export function ProjectPage() {
   const { slug = '' } = useParams();
   const project = projectBySlug(slug);
-  const { t, tr } = useI18n();
+  const { t, tr, lang } = useI18n();
   const navigate = useNavigate();
   const [index, setIndex] = useState(0);
 
@@ -150,6 +150,11 @@ export function ProjectPage() {
                   <li key={s}>{s}</li>
                 ))}
               </ul>
+              {project.appStoreUrl && (
+                <a className="info__appstore" href={project.appStoreUrl} target="_blank" rel="noreferrer" aria-label={t('viewer.appstore')}>
+                  <img src={asset(`badges/app-store-${lang}.svg`)} alt="" width={132} height={44} />
+                </a>
+              )}
               {project.liveUrl && (
                 <a className="btn btn--primary btn--default info__live" href={project.liveUrl} target="_blank" rel="noreferrer">
                   {t('viewer.live')}

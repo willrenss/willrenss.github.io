@@ -1709,6 +1709,16 @@ button.tag--outline:hover {
   align-self: flex-start;
   margin-top: 6px;
 }
+.info__appstore {
+  align-self: flex-start;
+  display: inline-block;
+  margin-top: 6px;
+  line-height: 0;
+  border-radius: 8px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.info__appstore:hover { transform: translateY(-1px); opacity: 0.92; }
+.info__appstore img { display: block; height: 44px; width: auto; }
 .info__highlights {
   flex: none;
   width: 380px;

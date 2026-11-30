@@ -29,6 +29,7 @@ export type Project = {
   slides: Slide[];
   footnote?: L10n;
   liveUrl?: string;
+  appStoreUrl?: string; // official App Store listing (shows the Download on the App Store badge)
   featured: boolean;
 };
 
@@ -396,6 +397,7 @@ const allProjects: Project[] = [
       { label: { en: 'Furniture', id: 'Furnitur' }, src: asset('projects/kost-4.jpg') },
     ],
     footnote: { en: 'Screenshots from the App Store listing.', id: 'Screenshot dari halaman App Store.' },
+    appStoreUrl: 'https://apps.apple.com/us/app/kost-simulator/id6826880909',
     featured: true,
   },
   {
@@ -483,6 +485,7 @@ const allProjects: Project[] = [
       { label: { en: 'Catch', id: 'Tangkapan' }, src: asset('projects/seaseek-4.png') },
     ],
     footnote: { en: 'App Store screenshots. Built with a team (product manager and UI designer).', id: 'Screenshot App Store. Dibangun bersama tim (product manager dan UI designer).' },
+    appStoreUrl: 'https://apps.apple.com/us/app/seaseek/id6833073240',
     featured: true,
   },
 ];
