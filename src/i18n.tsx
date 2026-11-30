@@ -26,10 +26,9 @@ const strings = {
   'hero.scroll': { en: 'SCROLL DOWN  →', id: 'GULIR KE BAWAH  →' },
   'hero.photoAlt': { en: 'Portrait of William Lourensius', id: 'Foto William Lourensius' },
 
-  'stats.1': { en: 'Featured projects', id: 'Proyek unggulan' },
+  'stats.1': { en: 'Projects built', id: 'Proyek dibuat' },
   'stats.2': { en: 'GPA · Cum Laude', id: 'IPK · Cum Laude' },
-  'stats.3': { en: 'Roles in industry & campus IT', id: 'Peran di industri & IT kampus' },
-  'stats.4': { en: 'Kejar Mimpi scholarship', id: 'Beasiswa Kejar Mimpi' },
+  'stats.3': { en: 'Apps on the App Store', id: 'Aplikasi di App Store' },
 
   'about.tag': { en: 'About', id: 'Tentang' },
   'about.title': { en: 'Good code starts with understanding people.', id: 'Kode yang baik berawal dari memahami orang.' },
@@ -56,7 +55,6 @@ const strings = {
   'work.next': { en: 'Next project', id: 'Proyek berikutnya' },
   'work.list': { en: 'Projects', id: 'Proyek' },
   'work.detail': { en: 'View detail →', id: 'Lihat detail →' },
-  'work.featured': { en: 'FEATURED', id: 'UNGGULAN' },
   'work.more.eyebrow': { en: 'MORE WORK', id: 'KARYA LAINNYA' },
   'work.more.title': { en: 'Want to see more?', id: 'Mau lihat lebih banyak?' },
   'work.more.desc': { en: 'Browse the source of these projects and more on GitHub.', id: 'Lihat kode sumber proyek-proyek ini dan lainnya di GitHub.' },
@@ -101,7 +99,6 @@ const strings = {
   'viewer.noScreens': { en: 'Screens for this project are not published yet.', id: 'Tampilan layar proyek ini belum dipublikasikan.' },
   'viewer.github': { en: 'View on GitHub', id: 'Lihat di GitHub' },
   'viewer.live': { en: 'Visit live site ↗', id: 'Kunjungi situs ↗' },
-  'viewer.team': { en: 'Team', id: 'Tim' },
   'viewer.appstore': { en: 'Download on the App Store', id: 'Unduh di App Store' },
 
   'nf.title': { en: 'Page not found', id: 'Halaman tidak ditemukan' },

@@ -30,7 +30,6 @@ export type Project = {
   footnote?: L10n;
   liveUrl?: string;
   links?: { label: L10n; url: string }[]; // several external links (e.g. a web app and a mobile demo)
-  team?: string[]; // everyone who built the project, shown under the tech stack
   appStoreUrl?: string; // official App Store listing (shows the Download on the App Store badge)
   featured: boolean;
   demo?: boolean; // shown with a "Demo only" label (not a production service)
@@ -251,7 +250,6 @@ const allProjects: Project[] = [
     highlights: [
       { en: 'Won the competition it was built for', id: 'Menang di lomba yang diikuti' },
       { en: 'Booking bar with destination, date and budget, plus a destination carousel', id: 'Form booking dengan destinasi, tanggal, dan budget, serta carousel destinasi' },
-      { en: 'Built with a team of three; I was the main contributor', id: 'Dibuat bersama tim bertiga; saya kontributor utama' },
     ],
     device: 'browser',
     windowPath: 'dolan-travel / home',
@@ -340,8 +338,8 @@ const allProjects: Project[] = [
     logo: { kind: 'tile', src: asset('projects/logo-lagrande.svg') },
     tagline: { en: 'Restaurant cashier in C with multilinked lists and a colour console UI, running live in the browser.', id: 'Kasir restoran dalam C dengan multilist dan antarmuka konsol berwarna, jalan langsung di browser.' },
     description: {
-      en: 'A cashier program in C for the fictional La Grande restaurant, built by a team of four for a data structures course (Struktur Data dan Algoritma). Waiters add bills per table, update or combine them, split one bill into several and take payment, and the owner sees the best and worst selling menu and the profit. Bills and orders live in multilinked lists, the menu is kept in linked lists, and everything is saved to text files. It runs as a keyboard-driven console UI with coloured, animated borders, and the original C code now runs in the browser, compiled to WebAssembly.',
-      id: 'Program kasir dalam bahasa C untuk restoran fiktif La Grande, dibuat bertim empat untuk mata kuliah Struktur Data dan Algoritma. Pelayan menambah nota per meja, mengubah atau menggabungkannya, memisah satu nota menjadi beberapa lalu menerima pembayaran, dan pemilik melihat menu terlaku, menu tidak laku, serta keuntungan. Nota dan pesanan disimpan dalam multilist, menu dalam linked list, dan semuanya ditulis ke berkas teks. Antarmukanya konsol berbasis keyboard dengan border berwarna dan beranimasi, dan kode C aslinya kini berjalan di browser lewat WebAssembly.',
+      en: 'A cashier program in C for the fictional La Grande restaurant, built for a data structures course (Struktur Data dan Algoritma). Waiters add bills per table, update or combine them, split one bill into several and take payment, and the owner sees the best and worst selling menu and the profit. Bills and orders live in multilinked lists, the menu is kept in linked lists, and everything is saved to text files. It runs as a keyboard-driven console UI with coloured, animated borders, and the original C code now runs in the browser, compiled to WebAssembly.',
+      id: 'Program kasir dalam bahasa C untuk restoran fiktif La Grande, dibuat untuk mata kuliah Struktur Data dan Algoritma. Pelayan menambah nota per meja, mengubah atau menggabungkannya, memisah satu nota menjadi beberapa lalu menerima pembayaran, dan pemilik melihat menu terlaku, menu tidak laku, serta keuntungan. Nota dan pesanan disimpan dalam multilist, menu dalam linked list, dan semuanya ditulis ke berkas teks. Antarmukanya konsol berbasis keyboard dengan border berwarna dan beranimasi, dan kode C aslinya kini berjalan di browser lewat WebAssembly.',
     },
     stack: ['C', 'Linked list', 'Multilist', 'File handling', 'WebAssembly'],
     highlights: [
@@ -374,8 +372,8 @@ const allProjects: Project[] = [
     logo: { kind: 'tile', src: asset('projects/logo-kios.svg') },
     tagline: { en: 'Mall stall rental manager written in C, running live in the browser.', id: 'Aplikasi pengelola sewa kios mal dalam bahasa C, jalan langsung di browser.' },
     description: {
-      en: 'A console program in C for managing stalls in a shopping mall: create stalls (regular or exclusive), register up to five tenants per stall with rental dates, and see occupancy, rental length, total income and the busiest tenants. Built as a first-year final project (Dasar Pemrograman) in a team of three. The original C code now runs in the browser, compiled to WebAssembly.',
-      id: 'Program konsol bahasa C untuk mengelola kios di mal: membuat kios (biasa atau eksklusif), mendaftarkan hingga lima penyewa per kios beserta tanggal sewa, lalu melihat keterisian, lama sewa, total pendapatan, dan penyewa terbanyak. Dibuat sebagai tugas besar Dasar Pemrograman semester 2 dalam tim bertiga. Kode C aslinya kini berjalan di browser lewat WebAssembly.',
+      en: 'A console program in C for managing stalls in a shopping mall: create stalls (regular or exclusive), register up to five tenants per stall with rental dates, and see occupancy, rental length, total income and the busiest tenants. Built as a first-year final project (Dasar Pemrograman) The original C code now runs in the browser, compiled to WebAssembly.',
+      id: 'Program konsol bahasa C untuk mengelola kios di mal: membuat kios (biasa atau eksklusif), mendaftarkan hingga lima penyewa per kios beserta tanggal sewa, lalu melihat keterisian, lama sewa, total pendapatan, dan penyewa terbanyak. Dibuat sebagai tugas besar Dasar Pemrograman semester 2 Kode C aslinya kini berjalan di browser lewat WebAssembly.',
     },
     stack: ['C', 'Dev-C++', 'WebAssembly', 'Emscripten'],
     highlights: [
@@ -484,7 +482,6 @@ const allProjects: Project[] = [
       { label: { en: 'Character Details', id: 'Detail Karakter' }, src: asset('projects/lectio-3.png') },
       { label: { en: 'Traits & Notes', id: 'Sifat & Catatan' }, src: asset('projects/lectio-4.png') },
     ],
-    team: ['Jatayu Muhammad Wicaksono', 'Muhammad Rayhan Nanda', 'Daud Dimas Prasetyo', 'Risanto Mulyo', 'Marthiza Fikriya Mulyadi', 'William Lourensius'],
     footnote: { en: 'Captured from the iOS simulator with sample data.', id: 'Diambil dari simulator iOS dengan data contoh.' },
     featured: true,
   },
@@ -543,7 +540,7 @@ const allProjects: Project[] = [
       { label: { en: 'Collection', id: 'Koleksi' }, src: asset('projects/seaseek-3.png') },
       { label: { en: 'Catch', id: 'Tangkapan' }, src: asset('projects/seaseek-4.png') },
     ],
-    footnote: { en: 'App Store screenshots. Built with a team (product manager and UI designer).', id: 'Screenshot App Store. Dibangun bersama tim (product manager dan UI designer).' },
+    footnote: { en: 'App Store screenshots.', id: 'Screenshot App Store.' },
     appStoreUrl: 'https://apps.apple.com/us/app/seaseek/id6833073240',
     featured: true,
   },

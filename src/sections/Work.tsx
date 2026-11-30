@@ -246,7 +246,7 @@ export function Work() {
     }
   }, [active.slug, reduced]);
 
-  const eyebrow = (p: Project) => [p.featured ? t('work.featured') : null, tr(p.platform), p.year].filter(Boolean).join(' · ');
+  const eyebrow = (p: Project) => [tr(p.platform), p.year].filter(Boolean).join(' · ');
   const counter = `${String(mod(Math.round(targetRef.current), n) + 1).padStart(2, '0')} / ${String(n).padStart(2, '0')}`;
 
   // gear dots rotate with the wheel

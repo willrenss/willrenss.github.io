@@ -1,6 +1,6 @@
 import { useI18n } from '../i18n';
 import { activities, contact, education, experience, skillGroups, softSkills, techRibbon } from '../data/content';
-import { asset } from '../data/projects';
+import { asset, projects } from '../data/projects';
 import { Bullet, ButtonLink, SectionHeading, SocialLink, Tag } from '../components/ui';
 
 export function Hero() {
@@ -46,10 +46,9 @@ export function TechRibbon() {
 export function Stats() {
   const { t } = useI18n();
   const stats = [
-    { value: '5', key: 'stats.1' as const },
+    { value: String(projects.length), key: 'stats.1' as const },
     { value: '3.83', key: 'stats.2' as const },
-    { value: '3', key: 'stats.3' as const },
-    { value: 'Top 50', key: 'stats.4' as const },
+    { value: String(projects.filter((p) => p.appStoreUrl).length), key: 'stats.3' as const },
   ];
   return (
     <section className="stats" id="stats" aria-label="Highlights">
