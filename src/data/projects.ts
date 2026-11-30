@@ -221,9 +221,10 @@ const allProjects: Project[] = [
       { label: { en: 'Attendance', id: 'Presensi' }, src: asset('projects/siatma-4.jpg') },
     ],
     footnote: {
-      en: 'Screens recreated from the app’s Flutter UI with dummy data.',
-      id: 'Tampilan dibuat ulang dari UI Flutter aplikasinya dengan data dummy.',
+      en: 'Screens recreated from the app’s Flutter UI. The live demo is interactive with dummy data (log in with 190000000 / demo); it is not the official campus app.',
+      id: 'Tampilan dibuat ulang dari UI Flutter aplikasinya. Demo live-nya interaktif dengan data dummy (masuk dengan 190000000 / demo); bukan aplikasi resmi kampus.',
     },
+    liveUrl: 'https://siatma-mobile-demo.vercel.app',
     featured: false,
   },
   {
