@@ -30,6 +30,7 @@ export type Project = {
   footnote?: L10n;
   liveUrl?: string;
   links?: { label: L10n; url: string }[]; // several external links (e.g. a web app and a mobile demo)
+  team?: string[]; // everyone who built the project, shown under the tech stack
   appStoreUrl?: string; // official App Store listing (shows the Download on the App Store badge)
   featured: boolean;
 };
@@ -479,6 +480,7 @@ const allProjects: Project[] = [
       { label: { en: 'Character Details', id: 'Detail Karakter' }, src: asset('projects/lectio-3.png') },
       { label: { en: 'Traits & Notes', id: 'Sifat & Catatan' }, src: asset('projects/lectio-4.png') },
     ],
+    team: ['Jatayu Muhammad Wicaksono', 'Muhammad Rayhan Nanda', 'Daud Dimas Prasetyo', 'Risanto Mulyo', 'Marthiza Fikriya Mulyadi', 'William Lourensius'],
     footnote: { en: 'Captured from the iOS simulator with sample data.', id: 'Diambil dari simulator iOS dengan data contoh.' },
     featured: true,
   },

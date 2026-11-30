@@ -99,6 +99,7 @@ const strings = {
   'viewer.noScreens': { en: 'Screens for this project are not published yet.', id: 'Tampilan layar proyek ini belum dipublikasikan.' },
   'viewer.github': { en: 'View on GitHub', id: 'Lihat di GitHub' },
   'viewer.live': { en: 'Visit live site ↗', id: 'Kunjungi situs ↗' },
+  'viewer.team': { en: 'Team', id: 'Tim' },
   'viewer.appstore': { en: 'Download on the App Store', id: 'Unduh di App Store' },
 
   'nf.title': { en: 'Page not found', id: 'Halaman tidak ditemukan' },

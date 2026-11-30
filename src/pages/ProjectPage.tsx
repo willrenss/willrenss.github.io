@@ -150,6 +150,11 @@ export function ProjectPage() {
                   <li key={s}>{s}</li>
                 ))}
               </ul>
+              {project.team && (
+                <p className="info__team">
+                  <span>{t('viewer.team')}</span> {project.team.join(' · ')}
+                </p>
+              )}
               {project.appStoreUrl && (
                 <a className="info__appstore" href={project.appStoreUrl} target="_blank" rel="noreferrer" aria-label={t('viewer.appstore')}>
                   <img src={asset(`badges/app-store-${lang}.svg`)} alt="" width={132} height={44} />
