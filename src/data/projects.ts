@@ -170,8 +170,8 @@ const allProjects: Project[] = [
     logo: { kind: 'mark', src: asset('projects/logo-cherry.png'), bg: '#ffffff' },
     tagline: { en: 'Event ticketing with a web app for organisers and a mobile app for buyers.', id: 'Tiket acara dengan web untuk penyelenggara dan aplikasi mobile untuk pembeli.' },
     description: {
-      en: 'An event ticketing platform. Organisers create events on the web, with registration forms, participant data, transactions, certificates and Q&A; buyers browse news, genres and events in the mobile app, pick tickets and pay, backed by a Laravel API.',
-      id: 'Platform tiket acara. Penyelenggara membuat acara di web, lengkap dengan form pendaftaran, data peserta, transaksi, sertifikat, dan tanya jawab; pembeli menjelajahi berita, genre, dan acara di aplikasi mobile, memilih tiket, lalu membayar, didukung API Laravel.',
+      en: 'An event ticketing platform. Organisers create events on the web, with registration forms, participant data, transactions, certificates and Q&A. Buyers browse news, genres and events in the mobile app, pick tickets and pay, backed by a Laravel API.',
+      id: 'Platform tiket acara. Penyelenggara membuat acara di web, lengkap dengan form pendaftaran, data peserta, transaksi, sertifikat, dan tanya jawab. Pembeli menjelajahi berita, genre, dan acara di aplikasi mobile, memilih tiket, lalu membayar, didukung API Laravel.',
     },
     stack: ['Vue.js', 'Vuetify', 'Tailwind', 'Laravel', 'Flutter'],
     highlights: [
@@ -192,8 +192,8 @@ const allProjects: Project[] = [
       { label: { en: 'Mobile · Transaction', id: 'Mobile · Transaksi' }, src: asset('projects/cherry-mobile-4.jpg'), device: 'phone', path: 'cherry-ticket-mobile / transaction' },
     ],
     footnote: {
-      en: 'Web screens from the live site. The mobile demo is recreated from the Flutter UI and runs on dummy data (sign in with the pre-filled demo account); it is not the official app.',
-      id: 'Tampilan web dari situs live. Demo mobile dibuat ulang dari UI Flutter dan berjalan dengan data dummy (masuk dengan akun demo yang sudah terisi); bukan aplikasi resmi.',
+      en: 'Web screens from the live site. The mobile demo is recreated from the Flutter UI and runs on dummy data (sign in with the pre-filled demo account). It is not the official app.',
+      id: 'Tampilan web dari situs live. Demo mobile dibuat ulang dari UI Flutter dan berjalan dengan data dummy (masuk dengan akun demo yang sudah terisi). Bukan aplikasi resmi.',
     },
     links: [
       { label: { en: 'Open web app ↗', id: 'Buka aplikasi web ↗' }, url: 'https://cherry-ticket-web.vercel.app' },
@@ -228,8 +228,8 @@ const allProjects: Project[] = [
       { label: { en: 'Attendance', id: 'Presensi' }, src: asset('projects/siatma-4.jpg') },
     ],
     footnote: {
-      en: 'Screens recreated from the app’s Flutter UI. The live demo is interactive with dummy data (log in with 190000000 / demo); it is not the official campus app.',
-      id: 'Tampilan dibuat ulang dari UI Flutter aplikasinya. Demo live-nya interaktif dengan data dummy (masuk dengan 190000000 / demo); bukan aplikasi resmi kampus.',
+      en: 'Screens recreated from the app’s Flutter UI. The live demo is interactive with dummy data (log in with 190000000 / demo). It is not the official campus app.',
+      id: 'Tampilan dibuat ulang dari UI Flutter aplikasinya. Demo live-nya interaktif dengan data dummy (masuk dengan 190000000 / demo). Bukan aplikasi resmi kampus.',
     },
     liveUrl: 'https://siatma-mobile-demo.vercel.app',
     featured: false,
@@ -288,8 +288,8 @@ const allProjects: Project[] = [
     windowPath: 'akb-korean-bbq / login',
     slides: [{ label: { en: 'Login', id: 'Masuk' }, src: asset('projects/akb-1.jpg') }],
     footnote: {
-      en: 'Live demo with sample data on Vercel; changes reset automatically.',
-      id: 'Demo live dengan data contoh di Vercel; perubahan ter-reset otomatis.',
+      en: 'Live demo with sample data on Vercel. Changes reset automatically.',
+      id: 'Demo live dengan data contoh di Vercel. Perubahan ter-reset otomatis.',
     },
     liveUrl: 'https://akb-korean-bbq.vercel.app',
     featured: false,
@@ -304,8 +304,8 @@ const allProjects: Project[] = [
     logo: { kind: 'tile', src: asset('projects/logo-hotel.svg') },
     tagline: { en: 'Hotel management desktop app in Java Swing, running live in the browser.', id: 'Aplikasi manajemen hotel desktop dengan Java Swing, jalan langsung di browser.' },
     description: {
-      en: 'A hotel management desktop application written in Java for an object-oriented programming course (PBO). Guests register, check in to a room and check out; staff see which rooms are free; admins manage employees, see all rooms and read the report of finished stays. It follows a layered design with model, DAO, control and UI packages, custom exceptions for validation, and an Access database. The original Swing app now runs in the browser through CheerpJ.',
-      id: 'Aplikasi manajemen hotel desktop dalam Java untuk mata kuliah Pemrograman Berorientasi Objek (PBO). Tamu mendaftar, check-in ke kamar, dan check-out; staff melihat kamar mana yang kosong; admin mengelola pegawai, melihat semua kamar, dan membaca laporan menginap yang sudah selesai. Strukturnya berlapis dengan paket model, DAO, control, dan UI, exception khusus untuk validasi, serta database Access. Aplikasi Swing aslinya kini berjalan di browser lewat CheerpJ.',
+      en: 'A hotel management desktop application written in Java for an object-oriented programming course (PBO). Guests register, check in to a room and check out. Staff see which rooms are free. Admins manage employees, see all rooms and read the report of finished stays. It follows a layered design with model, DAO, control and UI packages, custom exceptions for validation, and an Access database. The original Swing app now runs in the browser through CheerpJ.',
+      id: 'Aplikasi manajemen hotel desktop dalam Java untuk mata kuliah Pemrograman Berorientasi Objek (PBO). Tamu mendaftar, check-in ke kamar, dan check-out. Staff melihat kamar mana yang kosong. Admin mengelola pegawai, melihat semua kamar, dan membaca laporan menginap yang sudah selesai. Strukturnya berlapis dengan paket model, DAO, control, dan UI, exception khusus untuk validasi, serta database Access. Aplikasi Swing aslinya kini berjalan di browser lewat CheerpJ.',
     },
     stack: ['Java', 'Swing', 'MS Access', 'UCanAccess', 'CheerpJ'],
     highlights: [
@@ -323,8 +323,8 @@ const allProjects: Project[] = [
       { label: { en: 'Guest menu', id: 'Menu tamu' }, src: asset('projects/hotel-5.png'), path: 'hotel-alpha / tamu' },
     ],
     footnote: {
-      en: 'Live demo runs the original Java app in your browser with demo accounts shown on the page; data stays on your device.',
-      id: 'Demo live menjalankan aplikasi Java asli di browser kamu dengan akun demo tertera di halamannya; data tetap di perangkatmu.',
+      en: 'Live demo runs the original Java app in your browser with demo accounts shown on the page. Data stays on your device.',
+      id: 'Demo live menjalankan aplikasi Java asli di browser kamu dengan akun demo tertera di halamannya. Data tetap di perangkatmu.',
     },
     liveUrl: 'https://hotel-alpha-pbo.vercel.app',
     featured: false,
@@ -344,8 +344,8 @@ const allProjects: Project[] = [
     stack: ['C', 'Linked list', 'Multilist', 'File handling', 'WebAssembly'],
     highlights: [
       { en: 'Multilinked lists, with a list of bills that each hold their own list of ordered items', id: 'Multilist, yaitu daftar nota yang masing-masing menyimpan daftar pesanannya sendiri' },
-      { en: 'Add, update, combine and split bills; payment is refused when the cash is short', id: 'Tambah, ubah, gabung, dan pisah nota; pembayaran ditolak jika uang kurang' },
-      { en: 'Profit report with best and worst selling menu; menu and bills saved to text files', id: 'Laporan keuntungan dengan menu terlaku dan tidak laku; menu dan nota disimpan ke berkas teks' },
+      { en: 'Add, update, combine and split bills, with payment refused when the cash is short', id: 'Tambah, ubah, gabung, dan pisah nota, dengan pembayaran ditolak jika uang kurang' },
+      { en: 'Profit report with best and worst selling menu, and menu and bills saved to text files', id: 'Laporan keuntungan dengan menu terlaku dan tidak laku, serta menu dan nota disimpan ke berkas teks' },
     ],
     device: 'browser',
     windowPath: 'la-grande-pos / menu',
@@ -357,8 +357,8 @@ const allProjects: Project[] = [
       { label: { en: 'Report', id: 'Laporan' }, src: asset('projects/lagrande-5.png'), path: 'la-grande-pos / laporan' },
     ],
     footnote: {
-      en: 'Live demo runs the original C code in your browser with the sample data from the project; changes stay on your device.',
-      id: 'Demo live menjalankan kode C asli di browser kamu dengan data contoh dari proyeknya; perubahan tetap di perangkatmu.',
+      en: 'Live demo runs the original C code in your browser with the sample data from the project. Changes stay on your device.',
+      id: 'Demo live menjalankan kode C asli di browser kamu dengan data contoh dari proyeknya. Perubahan tetap di perangkatmu.',
     },
     liveUrl: 'https://la-grande-kasir.vercel.app',
     featured: false,
@@ -378,7 +378,7 @@ const allProjects: Project[] = [
     stack: ['C', 'Dev-C++', 'WebAssembly', 'Emscripten'],
     highlights: [
       { en: 'Keyboard-driven menus with animated borders, built from console cursor and colour calls', id: 'Menu berbasis keyboard dengan border beranimasi, dibangun dari kursor dan warna konsol' },
-      { en: 'Stalls and tenants saved to a binary file; rental length and price computed from dates', id: 'Data kios dan penyewa disimpan ke file biner; lama sewa dan harga dihitung dari tanggal' },
+      { en: 'Stalls and tenants saved to a binary file, with rental length and price computed from dates', id: 'Data kios dan penyewa disimpan ke file biner, dengan lama sewa dan harga dihitung dari tanggal' },
       { en: 'Runs unchanged in the browser, with Windows console calls re-implemented for a web terminal', id: 'Berjalan tanpa mengubah logika di browser, dengan pemanggilan konsol Windows diimplementasikan ulang untuk terminal web' },
     ],
     device: 'browser',
@@ -391,8 +391,8 @@ const allProjects: Project[] = [
       { label: { en: 'Stall details', id: 'Detail kios' }, src: asset('projects/kios-5.png'), path: 'atmajaya-super-mall / detail-kios' },
     ],
     footnote: {
-      en: 'Live demo runs the original C code in your browser; data stays on your device.',
-      id: 'Demo live menjalankan kode C asli di browser kamu; data tetap di perangkatmu.',
+      en: 'Live demo runs the original C code in your browser. Data stays on your device.',
+      id: 'Demo live menjalankan kode C asli di browser kamu. Data tetap di perangkatmu.',
     },
     liveUrl: 'https://atmajaya-super-mall.vercel.app',
     featured: false,

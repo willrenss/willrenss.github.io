@@ -91,7 +91,7 @@ export const activities: Activity[] = [
     title: same('Student Staff'),
     organization: { en: 'Faculty of Industrial Technology', id: 'Fakultas Teknologi Industri' },
     bullets: [
-      { en: 'Facilitated public lectures and educational events; verified and managed student activity documentation', id: 'Memfasilitasi kuliah umum dan acara edukasi; memverifikasi dan mengelola dokumentasi kegiatan mahasiswa' },
+      { en: 'Facilitated public lectures and educational events, and verified and managed student activity documentation', id: 'Memfasilitasi kuliah umum dan acara edukasi, serta memverifikasi dan mengelola dokumentasi kegiatan mahasiswa' },
       { en: 'Designed promotional materials and video content for faculty events and initiatives', id: 'Merancang materi promosi dan konten video untuk acara dan program fakultas' },
     ],
   },
@@ -101,7 +101,7 @@ export const activities: Activity[] = [
     organization: same('HIMAFORKA'),
     bullets: [
       { en: 'Organized technical competitions and workshops for student development', id: 'Menyelenggarakan kompetisi teknis dan workshop untuk pengembangan mahasiswa' },
-      { en: 'Served as emcee and event coordinator; documented events through photography and videography', id: 'Menjadi MC dan koordinator acara; mendokumentasikan acara lewat foto dan video' },
+      { en: 'Served as emcee and event coordinator, and documented events through photography and videography', id: 'Menjadi MC dan koordinator acara, serta mendokumentasikan acara lewat foto dan video' },
     ],
   },
   {
