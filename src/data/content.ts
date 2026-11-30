@@ -71,9 +71,9 @@ export const education: Education[] = [
   },
   {
     period: { en: 'Aug 2018 – Jan 2023', id: 'Agu 2018 – Jan 2023' },
-    title: { en: 'Bachelor of Informatics', id: 'S.Kom. Informatika' },
+    title: { en: 'Bachelor of Computer Science (S.Kom.)', id: 'S.Kom. Informatika' },
     institution: same('Universitas Atma Jaya Yogyakarta'),
-    description: { en: 'GPA 3.83 (Cum Laude) · Top Graduate of the Second Graduation Period (2022/2023)', id: 'IPK 3.83 (Cum Laude) · Lulusan terbaik periode wisuda kedua (2022/2023)' },
+    description: { en: 'Major in Informatics. GPA 3.83 (Cum Laude), top graduate of the second graduation period (2022/2023).', id: 'IPK 3.83 (Cum Laude), lulusan terbaik periode wisuda kedua (2022/2023).' },
   },
   {
     period: { en: 'Jun 2015 – May 2018', id: 'Jun 2015 – Mei 2018' },

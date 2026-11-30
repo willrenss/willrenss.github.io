@@ -51,8 +51,8 @@ const allProjects: Project[] = [
       id: 'Platform insight internal untuk tim market & sales.',
     },
     description: {
-      en: 'An internal insight platform for market and sales teams: industry insights publications, marketing & sales reporting newsletters, company and project directories, with role-based access.',
-      id: 'Platform insight internal untuk tim market dan sales: publikasi industry insights, newsletter marketing & sales reporting, direktori perusahaan dan proyek, dengan akses berbasis peran.',
+      en: 'An internal insight platform for market and sales teams. It covers industry insights publications, marketing and sales reporting newsletters, and company and project directories, with role-based access.',
+      id: 'Platform insight internal untuk tim market dan sales. Isinya publikasi industry insights, newsletter marketing dan sales reporting, serta direktori perusahaan dan proyek, dengan akses berbasis peran.',
     },
     stack: ['React', 'Vite', '.NET 8', 'SQL Server', 'Azure AD'],
     highlights: [
@@ -83,12 +83,12 @@ const allProjects: Project[] = [
       id: 'Kalkulasi biaya dengan alur request dan release.',
     },
     description: {
-      en: 'A cost base unit calculation platform: master data for prices, duties, hedging and insurance, a request and release workflow, with PDF and Excel export.',
-      id: 'Platform kalkulasi cost base unit: master data harga, bea, hedging, dan asuransi, alur request dan release, dengan ekspor PDF dan Excel.',
+      en: 'A cost base unit calculation platform. It holds master data for prices, duties, hedging and insurance, runs a request and release workflow, and exports to PDF and Excel.',
+      id: 'Platform kalkulasi cost base unit. Menyimpan master data harga, bea, hedging, dan asuransi, menjalankan alur request dan release, serta mengekspor ke PDF dan Excel.',
     },
     stack: ['React', 'Redux', '.NET 8', 'AWS Lambda', 'SQL Server'],
     highlights: [
-      { en: 'Dynamic calculation engine: price, duties, insurance, hedging and handling rolled into one cost base', id: 'Mesin kalkulasi dinamis: harga, bea, asuransi, hedging, dan handling digabung jadi satu cost base' },
+      { en: 'A dynamic calculation engine that rolls price, duties, insurance, hedging and handling into one cost base', id: 'Mesin kalkulasi dinamis yang menggabungkan harga, bea, asuransi, hedging, dan handling jadi satu cost base' },
       { en: 'Request-to-release approval workflow with status tracking', id: 'Alur persetujuan request-to-release dengan pelacakan status' },
       { en: 'PDF and Excel export of every calculation', id: 'Ekspor PDF dan Excel untuk setiap kalkulasi' },
     ],
@@ -110,8 +110,8 @@ const allProjects: Project[] = [
     logo: { kind: 'mark', src: asset('projects/logo-ormawa.png'), bg: 'var(--color-bg-icon-tile)' },
     tagline: { en: 'Directory of student organisations at Atma Jaya, built with Vue 3 and Laravel.', id: 'Direktori organisasi mahasiswa Atma Jaya, dibangun dengan Vue 3 dan Laravel.' },
     description: {
-      en: 'The Daftar Ormawa page of the Atma Jaya Student Life site: a directory of student organisations (ormawa) at university and faculty level, each with its logo and name, grouped by university and faculty so new students can see where to get involved. Built with Vue 3 and a Laravel back end.',
-      id: 'Halaman Daftar Ormawa pada situs Student Life Atma Jaya: direktori organisasi kemahasiswaan (ormawa) tingkat universitas dan fakultas, lengkap dengan logo dan namanya, dikelompokkan per universitas dan fakultas agar mahasiswa baru tahu ke mana bisa bergabung. Dibangun dengan Vue 3 dan back end Laravel.',
+      en: 'The Daftar Ormawa page of the Atma Jaya Student Life site. It is a directory of student organisations (ormawa) at university and faculty level, each with its logo and name, grouped by university and faculty so new students can see where to get involved. Built with Vue 3 and a Laravel back end.',
+      id: 'Halaman Daftar Ormawa pada situs Student Life Atma Jaya. Isinya direktori organisasi kemahasiswaan (ormawa) tingkat universitas dan fakultas, lengkap dengan logo dan namanya, dikelompokkan per universitas dan fakultas agar mahasiswa baru tahu ke mana bisa bergabung. Dibangun dengan Vue 3 dan back end Laravel.',
     },
     stack: ['Vue 3', 'Laravel'],
     highlights: [
@@ -138,8 +138,8 @@ const allProjects: Project[] = [
     logo: { kind: 'tile', src: asset('projects/logo-seminar.svg') },
     tagline: { en: 'Registration site for campus seminars and workshops.', id: 'Situs pendaftaran seminar dan workshop kampus.' },
     description: {
-      en: 'An event registration website for campus seminars: visitors search and browse upcoming webinars and workshops, read the details and register, while admins manage events and participants.',
-      id: 'Website pendaftaran seminar kampus: pengunjung mencari dan melihat webinar serta workshop, membaca detailnya, lalu mendaftar, sementara admin mengelola acara dan peserta.',
+      en: 'An event registration website for campus seminars. Visitors search upcoming webinars and workshops, read the details and register, while admins manage events and participants.',
+      id: 'Website pendaftaran seminar kampus. Pengunjung mencari webinar dan workshop yang akan datang, membaca detailnya, lalu mendaftar, sementara admin mengelola acara dan peserta.',
     },
     stack: ['ASP.NET', 'Bootstrap', 'SQL Server'],
     highlights: [
@@ -168,14 +168,14 @@ const allProjects: Project[] = [
     platform: { en: 'FULLSTACK', id: 'FULLSTACK' },
     categories: ['fullstack'],
     logo: { kind: 'mark', src: asset('projects/logo-cherry.png'), bg: '#ffffff' },
-    tagline: { en: 'Event ticketing: a web app for organisers, a mobile app for buyers.', id: 'Tiket acara: web untuk penyelenggara, aplikasi mobile untuk pembeli.' },
+    tagline: { en: 'Event ticketing with a web app for organisers and a mobile app for buyers.', id: 'Tiket acara dengan web untuk penyelenggara dan aplikasi mobile untuk pembeli.' },
     description: {
       en: 'An event ticketing platform. Organisers create events on the web, with registration forms, participant data, transactions, certificates and Q&A; buyers browse news, genres and events in the mobile app, pick tickets and pay, backed by a Laravel API.',
       id: 'Platform tiket acara. Penyelenggara membuat acara di web, lengkap dengan form pendaftaran, data peserta, transaksi, sertifikat, dan tanya jawab; pembeli menjelajahi berita, genre, dan acara di aplikasi mobile, memilih tiket, lalu membayar, didukung API Laravel.',
     },
     stack: ['Vue.js', 'Vuetify', 'Tailwind', 'Laravel', 'Flutter'],
     highlights: [
-      { en: 'Organiser dashboard: event profile, registration form builder, participants, transactions and certificates', id: 'Dasbor penyelenggara: profil acara, pembuat form pendaftaran, peserta, transaksi, dan sertifikat' },
+      { en: 'Organiser dashboard with event profile, registration form builder, participants, transactions and certificates', id: 'Dasbor penyelenggara dengan profil acara, pembuat form pendaftaran, peserta, transaksi, dan sertifikat' },
       { en: 'Mobile app to discover events by genre, choose tickets and track payment status', id: 'Aplikasi mobile untuk mencari acara per genre, memilih tiket, dan memantau status pembayaran' },
       { en: 'Admin tools for event categories, genres, cities, news and withdrawals', id: 'Fitur admin untuk kategori acara, genre, kota, berita, dan penarikan dana' },
     ],
@@ -210,8 +210,8 @@ const allProjects: Project[] = [
     logo: { kind: 'mark', src: asset('projects/logo-siatma.png'), bg: '#ffffff' },
     tagline: { en: 'Student portal app for schedules, grades and attendance.', id: 'Aplikasi portal mahasiswa untuk jadwal, nilai, dan presensi.' },
     description: {
-      en: 'A cross-platform student portal for Universitas Atma Jaya Yogyakarta, built at the campus IT office: class and exam schedules, study results (KHS and DHS), attendance per meeting, course evaluations, payments and campus news, backed by internal ASP.NET Core APIs.',
-      id: 'Aplikasi portal mahasiswa lintas platform untuk Universitas Atma Jaya Yogyakarta, dibuat di kantor IT kampus: jadwal kuliah dan ujian, hasil studi (KHS dan DHS), presensi per pertemuan, evaluasi mata kuliah, pembayaran, dan berita kampus, didukung API internal ASP.NET Core.',
+      en: 'A cross-platform student portal for Universitas Atma Jaya Yogyakarta, built at the campus IT office. It shows class and exam schedules, study results (KHS and DHS), attendance per meeting, course evaluations, payments and campus news, backed by internal ASP.NET Core APIs.',
+      id: 'Aplikasi portal mahasiswa lintas platform untuk Universitas Atma Jaya Yogyakarta, dibuat di kantor IT kampus. Menampilkan jadwal kuliah dan ujian, hasil studi (KHS dan DHS), presensi per pertemuan, evaluasi mata kuliah, pembayaran, dan berita kampus, didukung API internal ASP.NET Core.',
     },
     stack: ['Flutter', 'Dart', 'Provider', 'ASP.NET Core', 'SQL Server'],
     highlights: [
@@ -275,12 +275,12 @@ const allProjects: Project[] = [
     logo: { kind: 'tile', src: asset('projects/logo-akb.png') },
     tagline: { en: 'Restaurant management system for a Korean BBQ.', id: 'Sistem manajemen restoran Korean BBQ.' },
     description: {
-      en: 'A restaurant management system for a Korean BBQ restaurant, built for a software engineering course (P3L): staff sign in by role to manage the menu, tables, reservations, orders, payments, ingredient stock and employees, and owners get income, expense, sales and stock reports.',
-      id: 'Sistem manajemen restoran untuk restoran Korean BBQ, dibuat untuk mata kuliah P3L: staf masuk sesuai jabatan untuk mengelola menu, meja, reservasi, pesanan, pembayaran, stok bahan, dan karyawan, sementara owner mendapat laporan pendapatan, pengeluaran, penjualan, dan stok.',
+      en: 'A restaurant management system for a Korean BBQ restaurant, built for a software engineering course (P3L). Staff sign in by role to manage the menu, tables, reservations, orders, payments, ingredient stock and employees, and owners get income, expense, sales and stock reports.',
+      id: 'Sistem manajemen restoran untuk restoran Korean BBQ, dibuat untuk mata kuliah P3L. Staf masuk sesuai jabatan untuk mengelola menu, meja, reservasi, pesanan, pembayaran, stok bahan, dan karyawan, sementara owner mendapat laporan pendapatan, pengeluaran, penjualan, dan stok.',
     },
     stack: ['Vue 2', 'Vuetify', 'Laravel 7', 'Passport', 'MySQL'],
     highlights: [
-      { en: 'Role-based access for five roles: owner, operational manager, chef, waiter and cashier', id: 'Akses berbasis jabatan untuk lima peran: owner, operational manager, chef, waiter, dan cashier' },
+      { en: 'Role-based access for five roles (owner, operational manager, chef, waiter and cashier)', id: 'Akses berbasis jabatan untuk lima peran (owner, operational manager, chef, waiter, dan cashier)' },
       { en: 'Orders, tables, reservations and payments, with ingredient stock in, out and waste', id: 'Pesanan, meja, reservasi, dan pembayaran, dengan stok bahan masuk, keluar, dan sisa' },
       { en: 'Income, expense, sales and stock reports exported to PDF', id: 'Laporan pendapatan, pengeluaran, penjualan, dan stok yang bisa diekspor ke PDF' },
     ],
@@ -310,7 +310,7 @@ const allProjects: Project[] = [
     stack: ['Java', 'Swing', 'MS Access', 'UCanAccess', 'CheerpJ'],
     highlights: [
       { en: 'Three roles (admin, staff, guest) with their own menus, plus self-registration', id: 'Tiga peran (admin, staff, tamu) dengan menu masing-masing, plus pendaftaran akun sendiri' },
-      { en: 'Layered OOP design: model, DAO, control and UI packages with custom validation exceptions', id: 'Desain OOP berlapis: paket model, DAO, control, dan UI dengan exception validasi khusus' },
+      { en: 'Layered OOP design with model, DAO, control and UI packages and custom validation exceptions', id: 'Desain OOP berlapis dengan paket model, DAO, control, dan UI serta exception validasi khusus' },
       { en: 'Runs unchanged in the browser with a sample database of fictional people', id: 'Berjalan tanpa mengubah logika di browser dengan database contoh berisi orang fiktif' },
     ],
     device: 'browser',
@@ -343,7 +343,7 @@ const allProjects: Project[] = [
     },
     stack: ['C', 'Linked list', 'Multilist', 'File handling', 'WebAssembly'],
     highlights: [
-      { en: 'Multilinked lists: a list of bills, each holding its own list of ordered items', id: 'Multilist: daftar nota, masing-masing menyimpan daftar pesanannya sendiri' },
+      { en: 'Multilinked lists, with a list of bills that each hold their own list of ordered items', id: 'Multilist, yaitu daftar nota yang masing-masing menyimpan daftar pesanannya sendiri' },
       { en: 'Add, update, combine and split bills; payment is refused when the cash is short', id: 'Tambah, ubah, gabung, dan pisah nota; pembayaran ditolak jika uang kurang' },
       { en: 'Profit report with best and worst selling menu; menu and bills saved to text files', id: 'Laporan keuntungan dengan menu terlaku dan tidak laku; menu dan nota disimpan ke berkas teks' },
     ],
@@ -372,14 +372,14 @@ const allProjects: Project[] = [
     logo: { kind: 'tile', src: asset('projects/logo-kios.svg') },
     tagline: { en: 'Mall stall rental manager written in C, running live in the browser.', id: 'Aplikasi pengelola sewa kios mal dalam bahasa C, jalan langsung di browser.' },
     description: {
-      en: 'A console program in C for managing stalls in a shopping mall: create stalls (regular or exclusive), register up to five tenants per stall with rental dates, and see occupancy, rental length, total income and the busiest tenants. Built as a first-year final project (Dasar Pemrograman) The original C code now runs in the browser, compiled to WebAssembly.',
-      id: 'Program konsol bahasa C untuk mengelola kios di mal: membuat kios (biasa atau eksklusif), mendaftarkan hingga lima penyewa per kios beserta tanggal sewa, lalu melihat keterisian, lama sewa, total pendapatan, dan penyewa terbanyak. Dibuat sebagai tugas besar Dasar Pemrograman semester 2 Kode C aslinya kini berjalan di browser lewat WebAssembly.',
+      en: 'A console program in C for managing stalls in a shopping mall. It creates stalls (regular or exclusive), registers up to five tenants per stall with rental dates, and shows occupancy, rental length, total income and the busiest tenants. Built as a first-year final project (Dasar Pemrograman). The original C code now runs in the browser, compiled to WebAssembly.',
+      id: 'Program konsol bahasa C untuk mengelola kios di mal. Membuat kios (biasa atau eksklusif), mendaftarkan hingga lima penyewa per kios beserta tanggal sewa, lalu menampilkan keterisian, lama sewa, total pendapatan, dan penyewa terbanyak. Dibuat sebagai tugas besar Dasar Pemrograman semester 2. Kode C aslinya kini berjalan di browser lewat WebAssembly.',
     },
     stack: ['C', 'Dev-C++', 'WebAssembly', 'Emscripten'],
     highlights: [
       { en: 'Keyboard-driven menus with animated borders, built from console cursor and colour calls', id: 'Menu berbasis keyboard dengan border beranimasi, dibangun dari kursor dan warna konsol' },
       { en: 'Stalls and tenants saved to a binary file; rental length and price computed from dates', id: 'Data kios dan penyewa disimpan ke file biner; lama sewa dan harga dihitung dari tanggal' },
-      { en: 'Runs unchanged in the browser: Windows console calls were re-implemented for a web terminal', id: 'Berjalan tanpa mengubah logika di browser: pemanggilan konsol Windows diimplementasikan ulang untuk terminal web' },
+      { en: 'Runs unchanged in the browser, with Windows console calls re-implemented for a web terminal', id: 'Berjalan tanpa mengubah logika di browser, dengan pemanggilan konsol Windows diimplementasikan ulang untuk terminal web' },
     ],
     device: 'browser',
     windowPath: 'atmajaya-super-mall / menu',
@@ -406,8 +406,8 @@ const allProjects: Project[] = [
     logo: { kind: 'mark', src: asset('projects/logo-ckb.png'), bg: '#29382e' },
     tagline: { en: 'Driver app for delivery updates and trip plan scans.', id: 'Aplikasi driver untuk update pengiriman dan scan trip plan.' },
     description: {
-      en: 'A mobile e-tracking app for logistics drivers: scan a trip plan QR code, create jobs, and update each delivery leg step by step from release to departure to arrival, backed by a service that syncs with the back-office systems.',
-      id: 'Aplikasi e-tracking mobile untuk driver logistik: scan QR trip plan, buat job, dan update setiap leg pengiriman langkah demi langkah dari release, keberangkatan, hingga kedatangan, didukung layanan yang tersinkron dengan sistem back-office.',
+      en: 'A mobile e-tracking app for logistics drivers. Drivers scan a trip plan QR code, create jobs, and update each delivery leg step by step from release to departure to arrival, backed by a service that syncs with the back-office systems.',
+      id: 'Aplikasi e-tracking mobile untuk driver logistik. Driver scan QR trip plan, membuat job, dan mengupdate setiap leg pengiriman langkah demi langkah dari release, keberangkatan, hingga kedatangan, didukung layanan yang tersinkron dengan sistem back-office.',
     },
     stack: ['Flutter', 'Dart', 'Node.js', 'Express', 'SQL Server'],
     highlights: [
@@ -435,8 +435,8 @@ const allProjects: Project[] = [
     logo: { kind: 'tile', src: asset('projects/logo-kost.png') },
     tagline: { en: 'Cozy room decorator with live weather and a focus timer.', id: 'Dekorasi kamar kost dengan cuaca langsung dan focus timer.' },
     description: {
-      en: 'A cozy little kost room that is all yours: decorate it your way, watch the weather and time of day change outside the window, and study alongside a focus timer.',
-      id: 'Kamar kost mungil yang sepenuhnya milikmu: dekorasi sesukamu, lihat cuaca dan waktu berganti di luar jendela, dan belajar ditemani focus timer.',
+      en: 'A cozy little kost room that is all yours. Decorate it your way, watch the weather and time of day change outside the window, and study alongside a focus timer.',
+      id: 'Kamar kost mungil yang sepenuhnya milikmu. Dekorasi sesukamu, lihat cuaca dan waktu berganti di luar jendela, dan belajar ditemani focus timer.',
     },
     stack: ['Swift', 'SwiftUI', 'SceneKit', 'AVFoundation'],
     highlights: [
@@ -465,8 +465,8 @@ const allProjects: Project[] = [
     logo: { kind: 'tile', src: asset('projects/logo-lectio.png') },
     tagline: { en: 'Reading companion with a character relationship map.', id: 'Teman membaca dengan peta relasi karakter.' },
     description: {
-      en: 'A reading companion for tracking books, characters and how they relate: browse your saved books, map characters and their relationships on a canvas, and keep detailed notes for each one.',
-      id: 'Teman membaca untuk mencatat buku, karakter, dan relasinya: jelajahi buku tersimpan, petakan karakter dan hubungannya di kanvas, dan simpan catatan detail untuk setiap karakter.',
+      en: 'A reading companion for tracking books, characters and how they relate. Browse your saved books, map characters and their relationships on a canvas, and keep detailed notes for each one.',
+      id: 'Teman membaca untuk mencatat buku, karakter, dan relasinya. Jelajahi buku tersimpan, petakan karakter dan hubungannya di kanvas, dan simpan catatan detail untuk setiap karakter.',
     },
     stack: ['Swift', 'SwiftUI', 'SQLite.swift', 'PhotosUI'],
     highlights: [
@@ -494,13 +494,13 @@ const allProjects: Project[] = [
     logo: { kind: 'tile', src: asset('projects/logo-nowi.png') },
     tagline: { en: 'Event-gated proximity discovery with GPS check-in.', id: 'Discovery berbasis acara dengan check-in GPS.' },
     description: {
-      en: 'Event-gated proximity social discovery: find events on a map, check in once you are at the venue, and see who else is there, with no public profiles and no rejection.',
-      id: 'Social discovery berbasis kedekatan yang dibatasi acara: temukan acara di peta, check-in saat sudah di lokasi, dan lihat siapa saja yang ada di sana, tanpa profil publik dan tanpa penolakan.',
+      en: 'Social discovery for people at the same event. Find events on a map, check in once you are at the venue, and see who else is there, with no public profiles and no rejection.',
+      id: 'Social discovery untuk orang-orang di acara yang sama. Temukan acara di peta, check-in saat sudah di lokasi, dan lihat siapa saja yang ada di sana, tanpa profil publik dan tanpa penolakan.',
     },
     stack: ['Swift', 'SwiftUI', 'Vapor', 'PostgreSQL', 'Redis'],
     highlights: [
       { en: 'Event discovery with map search, trending lists and bookmarks', id: 'Discovery acara dengan pencarian peta, daftar trending, dan bookmark' },
-      { en: 'Check-in gated by GPS: radar only turns on within 500 m of the venue', id: 'Check-in dibatasi GPS: radar hanya aktif dalam radius 500 m dari lokasi' },
+      { en: 'Check-in is gated by GPS, so radar only turns on within 500 m of the venue', id: 'Check-in dibatasi GPS, sehingga radar hanya aktif dalam radius 500 m dari lokasi' },
       { en: 'BLE radar and UWB ranging once two people match', id: 'Radar BLE dan UWB ranging setelah dua orang cocok' },
     ],
     device: 'phone',
@@ -529,8 +529,8 @@ const allProjects: Project[] = [
     stack: ['Swift', 'SwiftUI', 'SwiftData', 'Core ML', 'Vision', 'PyTorch'],
     highlights: [
       { en: 'On-device Core ML recognition, trained on a custom dataset of 122 species', id: 'Pengenalan Core ML di perangkat, dilatih dengan dataset khusus 122 spesies' },
-      { en: 'Gamified journeys: island map, zones, quests and a collection of cards', id: 'Perjalanan bergaya game: peta pulau, zona, misi, dan koleksi kartu' },
-      { en: 'Accessibility work: VoiceOver and Large Text support', id: 'Aksesibilitas: dukungan VoiceOver dan Large Text' },
+      { en: 'Gamified journeys with an island map, zones, quests and a collection of cards', id: 'Perjalanan bergaya game dengan peta pulau, zona, misi, dan koleksi kartu' },
+      { en: 'Accessibility work, with VoiceOver and Large Text support', id: 'Aksesibilitas dengan dukungan VoiceOver dan Large Text' },
     ],
     device: 'phone',
     windowPath: 'seaseek / home',

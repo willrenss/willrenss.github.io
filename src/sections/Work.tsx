@@ -282,7 +282,6 @@ export function Work() {
         </svg>
 
         <p className="stage__eyebrow">{t('work.eyebrow')}</p>
-        <p className="stage__title">{t('work.turn')}</p>
 
         {/* Wheel: a listbox of projects */}
         <div
