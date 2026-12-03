@@ -483,6 +483,7 @@ const allProjects: Project[] = [
       { label: { en: 'Traits & Notes', id: 'Sifat & Catatan' }, src: asset('projects/lectio-4.png') },
     ],
     footnote: { en: 'Captured from the iOS simulator with sample data.', id: 'Diambil dari simulator iOS dengan data contoh.' },
+    appStoreUrl: 'https://apps.apple.com/us/app/lectio-reading-companion/id6840922779',
     featured: true,
   },
   {
