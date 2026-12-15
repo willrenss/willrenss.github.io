@@ -20,6 +20,9 @@ export function Hero() {
           <ButtonLink to="#contact" size="large" variant="outline">
             {t('hero.cta2')}
           </ButtonLink>
+          <ButtonLink to={asset('CV_William_Lourensius.pdf')} size="large" variant="outline" download="CV_William_Lourensius.pdf">
+            {t('hero.cta3')}
+          </ButtonLink>
         </div>
       </div>
       <div className="hero__visual">

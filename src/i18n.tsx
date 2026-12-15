@@ -15,7 +15,7 @@ const strings = {
   'lang.label': { en: 'Language', id: 'Bahasa' },
 
   'hero.tag': { en: 'Software developer in Jakarta', id: 'Software developer di Jakarta' },
-  'hero.title1': { en: 'I build websites and apps that are ', id: 'Saya membuat website dan aplikasi yang ' },
+  'hero.title1': { en: 'I build full‑stack software that is ', id: 'Saya membangun software full‑stack yang ' },
   'hero.title2': { en: 'easy to use.', id: 'mudah dipakai.' },
   'hero.intro': {
     en: 'I’m William, a software developer in Jakarta. I mostly work with React, and I have full-stack experience from Laravel, ASP.NET Core and Flutter projects.',
@@ -23,6 +23,7 @@ const strings = {
   },
   'hero.cta1': { en: 'See my work', id: 'Lihat karya saya' },
   'hero.cta2': { en: 'Get in touch', id: 'Hubungi saya' },
+  'hero.cta3': { en: 'Download CV', id: 'Unduh CV' },
   'hero.scroll': { en: 'SCROLL DOWN  →', id: 'GULIR KE BAWAH  →' },
   'hero.photoAlt': { en: 'Portrait of William Lourensius', id: 'Foto William Lourensius' },
 

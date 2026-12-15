@@ -20,7 +20,7 @@ export function ButtonLink({
   ...rest
 }: ButtonBase & { to: string } & AnchorHTMLAttributes<HTMLAnchorElement>) {
   const cls = btnClass(variant, size, className);
-  if (to.startsWith('#') || /^(https?:|mailto:|tel:)/.test(to)) {
+  if (to.startsWith('#') || /^(https?:|mailto:|tel:)/.test(to) || rest.download !== undefined) {
     return (
       <a className={cls} href={to} {...rest}>
         {children}
