@@ -666,6 +666,10 @@ button.tag--outline:hover {
   .hero__actions .btn {
     flex: 1;
   }
+  /* third button (Download CV) takes its own full-width row so the grid looks intentional */
+  .hero__actions .btn:nth-child(3) {
+    flex-basis: 100%;
+  }
 }
 
 /* ---------- tech ribbon (2:184) ---------- */
